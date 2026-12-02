@@ -30,17 +30,17 @@
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+1300"
+          "odds": "+1500"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+1600"
+          "odds": "+1500"
         },
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+5500"
+          "odds": "+6000"
         },
         {
           "name": "Ryan Gerard",
@@ -60,7 +60,7 @@
         {
           "name": "Tom Kim",
           "owgr": 28,
-          "odds": "+1800"
+          "odds": "+2000"
         },
         {
           "name": "Robert MacIntyre",
@@ -99,7 +99,8 @@
         },
         {
           "name": "Tiger Woods",
-          "owgr": null
+          "owgr": null,
+          "odds": "+12500"
         },
         {
           "name": "Cameron Young",
