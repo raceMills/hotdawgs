@@ -270,6 +270,7 @@ async function parseCheck() {
     if (q === "?dates=") continue;
     try {
       const j = await (await fetch("https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard" + q)).json();
+      if (process.env.PROBE === "dump" && !q) console.log("RAWJSON " + JSON.stringify(j));
       const b = C.parseScoreboard(j);
       console.log(q || "(current)", "OK:", b.event && b.event.name, b.event && b.event.round, b.players.length, "players;", JSON.stringify(b.players.slice(0, 3)));
     } catch (e) { console.log(q || "(current)", "PARSE ERROR:", e.stack); }
