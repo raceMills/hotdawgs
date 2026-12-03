@@ -15,7 +15,7 @@
         {
           "name": "Keegan Bradley",
           "owgr": 63,
-          "odds": "+3500"
+          "odds": "+3300"
         },
         {
           "name": "Michael Brennan",
@@ -25,12 +25,12 @@
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+2200"
+          "odds": "+2000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+1500"
+          "odds": "+1300"
         },
         {
           "name": "Matt Fitzpatrick",
@@ -40,7 +40,7 @@
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+5500"
+          "odds": "+6000"
         },
         {
           "name": "Ryan Gerard",
@@ -80,7 +80,7 @@
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "+210"
+          "odds": "+220"
         },
         {
           "name": "J.J. Spaun",
@@ -95,7 +95,7 @@
         {
           "name": "Justin Thomas",
           "owgr": 33,
-          "odds": "+1800"
+          "odds": "+1600"
         },
         {
           "name": "Tiger Woods",
@@ -175,7 +175,31 @@
           "url": "https://www.peacocktv.com/golf"
         }
       ],
-      "where": null
+      "where": null,
+      "tees": {
+        "1": {
+          "Akshay Bhatia": 1796313060000,
+          "Si Woo Kim": 1796313060000,
+          "Ryan Gerard": 1796313720000,
+          "Michael Brennan": 1796313720000,
+          "Sepp Straka": 1796314380000,
+          "Robert MacIntyre": 1796314380000,
+          "J.J. Spaun": 1796315040000,
+          "Jacob Bridgeman": 1796315040000,
+          "Sam Burns": 1796315700000,
+          "Chris Gotterup": 1796315700000,
+          "Rickie Fowler": 1796316360000,
+          "Keegan Bradley": 1796316360000,
+          "Justin Thomas": 1796317020000,
+          "Tiger Woods": 1796317020000,
+          "Tom Kim": 1796317680000,
+          "Scottie Scheffler": 1796317680000,
+          "Xander Schauffele": 1796318340000,
+          "Matt Fitzpatrick": 1796318340000,
+          "Cameron Young": 1796319000000,
+          "Hideki Matsuyama": 1796319000000
+        }
+      }
     },
     {
       "pgaTourId": "R2026088",
@@ -218,7 +242,8 @@
           "url": "https://www.golfchannel.com/watch/live"
         }
       ],
-      "where": null
+      "where": null,
+      "tees": {}
     }
   ]
 }
