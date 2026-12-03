@@ -262,6 +262,19 @@ async function espnRaw() {
     if (last) { const { linescores: holes, ...lr } = last; console.log("   round:", JSON.stringify(lr).slice(0, 300)); console.log("   tee:", JSON.stringify(lr).match(/"displayValue":"[A-Z][a-z]{2} [A-Z][a-z]{2}[^"]*"/g)); console.log("   holes:", JSON.stringify(holes || []).slice(0, 700)); }
   }
 }
-const run = { espn: espnRaw, report, "set-clock": setClock, status, "start-week": startWeek, pin, field: fieldProbe, url: urlProbe }[mode];
+// Run the app's own scoreboard parser on ESPN's live data and report any error
+async function parseCheck() {
+  const { createRequire } = await import("node:module");
+  const C = createRequire(import.meta.url)("../core.js");
+  for (const q of ["", "?dates=" + (startArg || "").replace(/-/g, "")]) {
+    if (q === "?dates=") continue;
+    try {
+      const j = await (await fetch("https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard" + q)).json();
+      const b = C.parseScoreboard(j);
+      console.log(q || "(current)", "OK:", b.event && b.event.name, b.event && b.event.round, b.players.length, "players;", JSON.stringify(b.players.slice(0, 3)));
+    } catch (e) { console.log(q || "(current)", "PARSE ERROR:", e.stack); }
+  }
+}
+const run = { parse: parseCheck, espn: espnRaw, report, "set-clock": setClock, status, "start-week": startWeek, pin, field: fieldProbe, url: urlProbe }[mode];
 if (!run) { console.error(`Unknown mode "${mode}"`); process.exit(1); }
 run().catch(e => { console.error(e.message); process.exit(1); });
