@@ -260,7 +260,7 @@
 <script>
   // App version. Bump it on every release: files load with it, and open phones notice
   // a new number and reload themselves.
-  const APP_VERSION = "2026-11-24.5";
+  const APP_VERSION = "2026-12-03.1";
   async function checkForUpdate() {
     try {
       const r = await fetch(location.pathname + "?check=" + Date.now(), { cache: "no-store" });
@@ -988,6 +988,14 @@
 
   // Fields saved by the "Update field" task. They come from the PGA Tour, which posts
   // fields days before ESPN does, so the draft can start as soon as the field is set.
+  async function savedTees(start) {
+    try {
+      const r = await fetch("field.json?v=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return null;
+      const e = ((await r.json()).events || []).find(x => x.start === start);
+      return e && e.tees && Object.keys(e.tees).length ? e.tees : null;
+    } catch (e) { return null; }
+  }
   async function savedField(start) {
     try {
       const r = await fetch("field.json?v=" + Date.now(), { cache: "no-store" });
@@ -1035,6 +1043,19 @@
       } else if (saved) {
         const odds = new Map(saved.players.filter(p => p.odds).map(p => [HDCore.compactKey(p.name), p.odds]));
         board.players.forEach(p => { const o = odds.get(HDCore.compactKey(p.name)); if (o) p.odds = o; });
+      }
+      // Tee times from the PGA Tour (ESPN only has them once a round is underway)
+      const teesFile = board.event ? await savedTees(board.event.start) : null;
+      if (teesFile) {
+        // The latest round the PGA Tour has posted tee times for
+        const rounds = Object.keys(teesFile).map(Number).sort((a, b) => b - a);
+        board.players.forEach(p => {
+          if (p.tee || p.hole || p.thru === "F" || p.pos >= 999) return;
+          for (const rn of rounds) {
+            const k = Object.keys(teesFile[rn]).find(n => HDCore.compactKey(n) === HDCore.compactKey(p.name));
+            if (k) { p.tee = teesFile[rn][k]; break; }
+          }
+        });
       }
       if (dataReady) matchPickNames(board.players, entriesFor(currentWeek()).map(e => e.name));
       live = { ok: true, loading: false, error: "", players: board.players, calendar: board.calendar, fetchedAt: new Date(), event: board.event, fieldSource };

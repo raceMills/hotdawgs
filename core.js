@@ -152,7 +152,7 @@
     const started = maxRound > 0;
     const players = raw.map(p => {
       if (missedCut(p) || withdrew(p)) return { name: p.name, pos: 999, posText: missedCut(p) ? "MC" : "WD", toPar: p.toPar, thru: "" };
-      if (!started) return { name: p.name, pos: p.order, posText: "—", toPar: "", thru: "" };
+      if (!started) return { name: p.name, pos: p.order, posText: "—", toPar: "", thru: "", tee: p.tee || null };
       const s = score(p);
       let pos = 1 + inPlay.filter(q => score(q) < s).length;
       let tied = inPlay.filter(q => score(q) === s).length > 1;

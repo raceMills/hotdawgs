@@ -116,6 +116,22 @@ async function placeFor(t, get) {
   } catch (e) { console.log(`geocode: ${e.message}`); }
   return where;
 }
+// Tee times by round, from the PGA Tour tee-times page: { "1": { "Akshay Bhatia": ms, ... } }
+async function teesFor(t) {
+  try {
+    const data = (await pageData(`/tournaments/${t.start.slice(0, 4)}/x/${t.id}/tee-times`))("teeTimes");
+    const out = {};
+    for (const r of (data && data.rounds) || []) {
+      const round = {};
+      for (const g of r.groups || []) for (const p of g.players || []) {
+        const nm = p.displayName || `${p.firstName || ""} ${p.lastName || ""}`.trim();
+        if (nm && g.teeTime) round[nm] = Number(g.teeTime);
+      }
+      if (Object.keys(round).length) out[r.roundInt] = round;
+    }
+    return out;
+  } catch (e) { console.log(`tee times: ${e.message}`); return {}; }
+}
 let lastPlace = null;
 async function watchFor(t) {
   try {
@@ -139,6 +155,7 @@ const events = [];
 for (const t of targets) {
   const watch = await watchFor(t);
   const where = lastPlace;
+  const tees = await teesFor(t);
   try {
     const get = await pageData(`/tournaments/${t.start.slice(0, 4)}/x/${t.id}/field`);
     const field = get("field");
@@ -155,11 +172,11 @@ for (const t of targets) {
       if (o) p.odds = o;
       delete p.pid;
     }
-    events.push({ pgaTourId: t.id, name: t.name, start: t.start, updated: field && field.lastUpdated ? new Date(field.lastUpdated).toISOString() : null, players: inField, alternates, watch, where });
-    console.log(`${t.name} (${t.start}): ${inField.length} in the field, ${alternates.length} alternates, ${inField.filter(p => p.odds).length} with odds, ${watch.length} TV/stream windows, ${where && where.lat ? `${where.city} ${where.lat},${where.lon}` : "no location"}`);
+    events.push({ pgaTourId: t.id, name: t.name, start: t.start, updated: field && field.lastUpdated ? new Date(field.lastUpdated).toISOString() : null, players: inField, alternates, watch, where, tees });
+    console.log(`${t.name} (${t.start}): ${inField.length} in the field, ${alternates.length} alternates, ${inField.filter(p => p.odds).length} with odds, ${watch.length} TV/stream windows, tee times for ${Object.keys(tees).length} round(s), ${where && where.lat ? `${where.city} ${where.lat},${where.lon}` : "no location"}`);
   } catch (e) {
     console.log(`${t.name} (${t.start}): field not available (${e.message})`);
-    events.push({ pgaTourId: t.id, name: t.name, start: t.start, updated: null, players: [], alternates: [], watch, where });
+    events.push({ pgaTourId: t.id, name: t.name, start: t.start, updated: null, players: [], alternates: [], watch, where, tees });
   }
 }
 if (!events.some(e => e.players.length)) console.log("No fields posted yet for these events.");
