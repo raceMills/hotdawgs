@@ -260,7 +260,7 @@
 <script>
   // App version. Bump it on every release: files load with it, and open phones notice
   // a new number and reload themselves.
-  const APP_VERSION = "2026-12-03.1";
+  const APP_VERSION = "2026-12-03.2";
   async function checkForUpdate() {
     try {
       const r = await fetch(location.pathname + "?check=" + Date.now(), { cache: "no-store" });
@@ -972,10 +972,21 @@
   // printed position, so ties, missed cuts and holes played are worked out here.
   const todayIso = () => new Date().toISOString().slice(0, 10);
   const parseScoreboard = HDCore.parseScoreboard;
+  // ESPN, with a second ESPN address and a timeout, since some networks (hotel wifi,
+  // traveling abroad, private relay) block or stall one of them
+  const LIVE_URLS = [LIVE_URL, LIVE_URL.replace("site.api.espn.com", "site.web.api.espn.com")];
   async function getBoard(query) {
-    const res = await fetch(LIVE_URL + (query || ""), { cache: "no-store" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    return parseScoreboard(await res.json());
+    let lastErr = null;
+    for (const base of LIVE_URLS) {
+      try {
+        const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 9000);
+        const res = await fetch(base + (query || ""), { cache: "no-store", signal: ctl.signal });
+        clearTimeout(t);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return parseScoreboard(await res.json());
+      } catch (e) { lastErr = e; }
+    }
+    throw lastErr || new Error("no scores");
   }
   const espnDate = (iso) => iso.replace(/-/g, "");
   // The tournament a pool week is pinned to (saved when the week starts)
@@ -1062,7 +1073,9 @@
     } catch (e) {
       live.loading = false;
       live.ok = false;
-      live.error = "Live scores couldn't load. Showing the organizer's entries instead.";
+      live.error = "Couldn't reach ESPN for live scores. Retrying every 30 seconds.";
+      clearTimeout(fetchLive._retry);
+      fetchLive._retry = setTimeout(() => { if (!document.hidden) fetchLive(); }, 30000);
     }
     rebuildGolfers();
     renderActive();
@@ -1155,6 +1168,8 @@
 
   function currentTourney() {
     if (live.event && live.event.name) return live.event;
+    const pin = typeof weekTourney === "function" ? weekTourney(currentWeek()) : null;
+    if (pin) return { name: pin.name, start: pin.start, end: "", where: "", round: 0, status: "", final: false };
     return parseSchedule(config.scheduleText).find(t => t.name === config.currentTournament) || null;
   }
 
