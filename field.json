@@ -40,7 +40,7 @@
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+6000"
+          "odds": "+5500"
         },
         {
           "name": "Ryan Gerard",
@@ -60,7 +60,7 @@
         {
           "name": "Tom Kim",
           "owgr": 28,
-          "odds": "+2000"
+          "odds": "+1800"
         },
         {
           "name": "Robert MacIntyre",
@@ -100,7 +100,7 @@
         {
           "name": "Tiger Woods",
           "owgr": null,
-          "odds": "+12500"
+          "odds": "+10000"
         },
         {
           "name": "Cameron Young",
@@ -181,7 +181,7 @@
       "pgaTourId": "R2026088",
       "name": "PGA Tour Q-School presented by Korn Ferry",
       "start": "2026-12-10",
-      "updated": "2026-11-26T00:00:49.829Z",
+      "updated": "2026-12-03T00:00:49.880Z",
       "players": [],
       "alternates": [],
       "watch": [
