@@ -10,47 +10,47 @@
         {
           "name": "Akshay Bhatia",
           "owgr": 37,
-          "odds": "+75000"
+          "odds": "+100000"
         },
         {
           "name": "Keegan Bradley",
           "owgr": 63,
-          "odds": "+10000"
+          "odds": "+35000"
         },
         {
           "name": "Michael Brennan",
           "owgr": 18,
-          "odds": "+2200"
+          "odds": "+17500"
         },
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+50000"
+          "odds": "+10000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+950"
+          "odds": "+3000"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+440"
+          "odds": "+1600"
         },
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+4000"
+          "odds": "+25000"
         },
         {
           "name": "Ryan Gerard",
           "owgr": 24,
-          "odds": "+6500"
+          "odds": "+22500"
         },
         {
           "name": "Chris Gotterup",
           "owgr": 7,
-          "odds": "+12500"
+          "odds": "+100000"
         },
         {
           "name": "Si Woo Kim",
@@ -60,64 +60,54 @@
         {
           "name": "Tom Kim",
           "owgr": 28,
-          "odds": "+10000"
+          "odds": "+100000"
         },
         {
           "name": "Robert MacIntyre",
           "owgr": 22,
-          "odds": "+8000"
+          "odds": "+100000"
         },
         {
           "name": "Hideki Matsuyama",
           "owgr": 29,
-          "odds": "+2200"
+          "odds": "+3300"
         },
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+390"
+          "odds": "+260"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "+150"
+          "odds": "-125"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+3300"
+          "odds": "+750"
         },
         {
           "name": "Sepp Straka",
           "owgr": 45,
-          "odds": "+17500"
+          "odds": "+12500"
         },
         {
           "name": "Justin Thomas",
-          "owgr": 33,
-          "odds": "+35000"
+          "owgr": 33
         },
         {
           "name": "Tiger Woods",
-          "owgr": null,
-          "odds": "+100000"
+          "owgr": null
         },
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+2500"
+          "odds": "+4000"
         }
       ],
       "alternates": [],
       "watch": [
-        {
-          "round": 2,
-          "start": 1796405400000,
-          "end": 1796419800000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
         {
           "round": 3,
           "start": 1796490000000,
@@ -212,6 +202,28 @@
           "Scottie Scheffler": 1796404440000,
           "Matt Fitzpatrick": 1796405100000,
           "Xander Schauffele": 1796405100000
+        },
+        "3": {
+          "Robert MacIntyre": 1796487060000,
+          "Tiger Woods": 1796487060000,
+          "Justin Thomas": 1796487720000,
+          "Tom Kim": 1796487720000,
+          "Akshay Bhatia": 1796488380000,
+          "Chris Gotterup": 1796488380000,
+          "Michael Brennan": 1796489040000,
+          "Rickie Fowler": 1796489040000,
+          "Keegan Bradley": 1796489700000,
+          "Ryan Gerard": 1796489700000,
+          "Sepp Straka": 1796490660000,
+          "Cameron Young": 1796490660000,
+          "Sam Burns": 1796491320000,
+          "Jacob Bridgeman": 1796491320000,
+          "Hideki Matsuyama": 1796491980000,
+          "Si Woo Kim": 1796491980000,
+          "J.J. Spaun": 1796492640000,
+          "Matt Fitzpatrick": 1796492640000,
+          "Scottie Scheffler": 1796493300000,
+          "Xander Schauffele": 1796493300000
         }
       }
     },
