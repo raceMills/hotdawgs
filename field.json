@@ -10,114 +10,106 @@
         {
           "name": "Akshay Bhatia",
           "owgr": 37,
-          "odds": "+4000"
+          "odds": "+75000"
         },
         {
           "name": "Keegan Bradley",
           "owgr": 63,
-          "odds": "+3300"
+          "odds": "+10000"
         },
         {
           "name": "Michael Brennan",
           "owgr": 18,
-          "odds": "+2500"
+          "odds": "+2200"
         },
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+2000"
+          "odds": "+25000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+1300"
+          "odds": "+950"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+1500"
+          "odds": "+440"
         },
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+6000"
+          "odds": "+4000"
         },
         {
           "name": "Ryan Gerard",
           "owgr": 24,
-          "odds": "+2000"
+          "odds": "+6000"
         },
         {
           "name": "Chris Gotterup",
           "owgr": 7,
-          "odds": "+1600"
+          "odds": "+10000"
         },
         {
           "name": "Si Woo Kim",
           "owgr": 15,
-          "odds": "+1600"
+          "odds": "+3300"
         },
         {
           "name": "Tom Kim",
           "owgr": 28,
-          "odds": "+1800"
+          "odds": "+10000"
         },
         {
           "name": "Robert MacIntyre",
           "owgr": 22,
-          "odds": "+2200"
+          "odds": "+8000"
         },
         {
           "name": "Hideki Matsuyama",
           "owgr": 29,
-          "odds": "+2000"
+          "odds": "+2200"
         },
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+1000"
+          "odds": "+390"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "+220"
+          "odds": "+155"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+1500"
+          "odds": "+3300"
         },
         {
           "name": "Sepp Straka",
           "owgr": 45,
-          "odds": "+4500"
+          "odds": "+15000"
         },
         {
           "name": "Justin Thomas",
           "owgr": 33,
-          "odds": "+1600"
+          "odds": "+35000"
         },
         {
           "name": "Tiger Woods",
           "owgr": null,
-          "odds": "+10000"
+          "odds": "+100000"
         },
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+1300"
+          "odds": "+2500"
         }
       ],
       "alternates": [],
       "watch": [
-        {
-          "round": 1,
-          "start": 1796319000000,
-          "end": 1796333400000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
         {
           "round": 2,
           "start": 1796405400000,
@@ -198,6 +190,28 @@
           "Matt Fitzpatrick": 1796318340000,
           "Cameron Young": 1796319000000,
           "Hideki Matsuyama": 1796319000000
+        },
+        "2": {
+          "Justin Thomas": 1796399160000,
+          "Tiger Woods": 1796399160000,
+          "Akshay Bhatia": 1796399820000,
+          "Jacob Bridgeman": 1796399820000,
+          "Tom Kim": 1796400480000,
+          "Chris Gotterup": 1796400480000,
+          "Robert MacIntyre": 1796401140000,
+          "Keegan Bradley": 1796401140000,
+          "Ryan Gerard": 1796401800000,
+          "Sepp Straka": 1796401800000,
+          "J.J. Spaun": 1796402460000,
+          "Cameron Young": 1796402460000,
+          "Hideki Matsuyama": 1796403120000,
+          "Si Woo Kim": 1796403120000,
+          "Michael Brennan": 1796403780000,
+          "Rickie Fowler": 1796403780000,
+          "Sam Burns": 1796404440000,
+          "Scottie Scheffler": 1796404440000,
+          "Matt Fitzpatrick": 1796405100000,
+          "Xander Schauffele": 1796405100000
         }
       }
     },
