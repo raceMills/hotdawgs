@@ -25,12 +25,12 @@
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+10000"
+          "odds": "+7000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+3000"
+          "odds": "+2700"
         },
         {
           "name": "Matt Fitzpatrick",
@@ -40,22 +40,22 @@
         {
           "name": "Rickie Fowler",
           "owgr": 51,
-          "odds": "+25000"
+          "odds": "+100000"
         },
         {
           "name": "Ryan Gerard",
           "owgr": 24,
-          "odds": "+22500"
+          "odds": "+17500"
         },
         {
           "name": "Chris Gotterup",
           "owgr": 7,
-          "odds": "+100000"
+          "odds": "+50000"
         },
         {
           "name": "Si Woo Kim",
           "owgr": 15,
-          "odds": "+3300"
+          "odds": "+2700"
         },
         {
           "name": "Tom Kim",
@@ -70,27 +70,27 @@
         {
           "name": "Hideki Matsuyama",
           "owgr": 29,
-          "odds": "+3300"
+          "odds": "+3000"
         },
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+260"
+          "odds": "+350"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "-125"
+          "odds": "-150"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+750"
+          "odds": "+950"
         },
         {
           "name": "Sepp Straka",
           "owgr": 45,
-          "odds": "+12500"
+          "odds": "+10000"
         },
         {
           "name": "Justin Thomas",
@@ -103,7 +103,7 @@
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+4000"
+          "odds": "+3300"
         }
       ],
       "alternates": [],
@@ -206,7 +206,6 @@
         "3": {
           "Robert MacIntyre": 1796487060000,
           "Tiger Woods": 1796487060000,
-          "Justin Thomas": 1796487720000,
           "Tom Kim": 1796487720000,
           "Akshay Bhatia": 1796488380000,
           "Chris Gotterup": 1796488380000,
