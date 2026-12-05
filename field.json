@@ -5,7 +5,7 @@
       "pgaTourId": "R2026478",
       "name": "Hero World Challenge",
       "start": "2026-12-03",
-      "updated": "2026-11-28T14:15:53.318Z",
+      "updated": "2026-12-05T14:20:52.166Z",
       "players": [
         {
           "name": "Akshay Bhatia",
@@ -20,22 +20,22 @@
         {
           "name": "Michael Brennan",
           "owgr": 18,
-          "odds": "+17500"
+          "odds": "+10000"
         },
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+7000"
+          "odds": "+4000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+2700"
+          "odds": "+950"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+1600"
+          "odds": "+2000"
         },
         {
           "name": "Rickie Fowler",
@@ -50,12 +50,12 @@
         {
           "name": "Chris Gotterup",
           "owgr": 7,
-          "odds": "+50000"
+          "odds": "+100000"
         },
         {
           "name": "Si Woo Kim",
           "owgr": 15,
-          "odds": "+2700"
+          "odds": "+4000"
         },
         {
           "name": "Tom Kim",
@@ -70,27 +70,27 @@
         {
           "name": "Hideki Matsuyama",
           "owgr": 29,
-          "odds": "+3000"
+          "odds": "+4500"
         },
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+350"
+          "odds": "+390"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "-150"
+          "odds": "-155"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+950"
+          "odds": "+1800"
         },
         {
           "name": "Sepp Straka",
           "owgr": 45,
-          "odds": "+10000"
+          "odds": "+100000"
         },
         {
           "name": "Justin Thomas",
@@ -98,12 +98,13 @@
         },
         {
           "name": "Tiger Woods",
-          "owgr": null
+          "owgr": null,
+          "odds": "+100000"
         },
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+3300"
+          "odds": "+2000"
         }
       ],
       "alternates": [],
@@ -230,8 +231,653 @@
       "pgaTourId": "R2026088",
       "name": "PGA Tour Q-School presented by Korn Ferry",
       "start": "2026-12-10",
-      "updated": "2026-12-03T00:00:49.880Z",
-      "players": [],
+      "updated": "2026-12-05T15:15:50.134Z",
+      "players": [
+        {
+          "name": "Tyson Alexander",
+          "owgr": 755
+        },
+        {
+          "name": "Alejandro Alonso",
+          "owgr": null
+        },
+        {
+          "name": "Felipe Alvarez",
+          "owgr": null
+        },
+        {
+          "name": "Seonghyeon An",
+          "owgr": null
+        },
+        {
+          "name": "Mason Andersen",
+          "owgr": 376
+        },
+        {
+          "name": "Carson Bacha",
+          "owgr": 449
+        },
+        {
+          "name": "Aaron Baddeley",
+          "owgr": null
+        },
+        {
+          "name": "Andrew Beckler",
+          "owgr": null
+        },
+        {
+          "name": "Brandon Berry",
+          "owgr": 688
+        },
+        {
+          "name": "Bryan Bigley",
+          "owgr": null
+        },
+        {
+          "name": "Justin Biwer",
+          "owgr": 319
+        },
+        {
+          "name": "Chandler Blanchet",
+          "owgr": 156
+        },
+        {
+          "name": "Barend Botha",
+          "owgr": 310
+        },
+        {
+          "name": "Joseph Bramlett",
+          "owgr": 341
+        },
+        {
+          "name": "Jackson Buchanan",
+          "owgr": 371
+        },
+        {
+          "name": "Bronson Burgoon",
+          "owgr": 460
+        },
+        {
+          "name": "John Marshall Butler",
+          "owgr": 258
+        },
+        {
+          "name": "Rafael Campos",
+          "owgr": 549
+        },
+        {
+          "name": "Will Cannon",
+          "owgr": 414
+        },
+        {
+          "name": "Frankie Capan III",
+          "owgr": 564
+        },
+        {
+          "name": "Jay Card III",
+          "owgr": 248
+        },
+        {
+          "name": "Ben Carr",
+          "owgr": 338
+        },
+        {
+          "name": "Jackson Chandler",
+          "owgr": null
+        },
+        {
+          "name": "Paul Chang",
+          "owgr": null
+        },
+        {
+          "name": "Davis Chatfield",
+          "owgr": 314
+        },
+        {
+          "name": "Luke Clanton",
+          "owgr": 274
+        },
+        {
+          "name": "Ford Clegg",
+          "owgr": null
+        },
+        {
+          "name": "Tommy Cocha",
+          "owgr": null
+        },
+        {
+          "name": "Ryan Cole",
+          "owgr": null
+        },
+        {
+          "name": "Trevor Cone",
+          "owgr": 331
+        },
+        {
+          "name": "Parker Coody",
+          "owgr": null
+        },
+        {
+          "name": "Charlie Crockett",
+          "owgr": 367
+        },
+        {
+          "name": "Quade Cummins",
+          "owgr": 596
+        },
+        {
+          "name": "Cam Davis",
+          "owgr": 429
+        },
+        {
+          "name": "Santiago de la Fuente",
+          "owgr": 573
+        },
+        {
+          "name": "Quentin Debove",
+          "owgr": 722
+        },
+        {
+          "name": "Anthony Delisanti",
+          "owgr": null
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "owgr": 189
+        },
+        {
+          "name": "Tyler Duncan",
+          "owgr": 422
+        },
+        {
+          "name": "Harrison Endycott",
+          "owgr": null
+        },
+        {
+          "name": "Ethan Evans",
+          "owgr": null
+        },
+        {
+          "name": "A.J. Ewart",
+          "owgr": 213
+        },
+        {
+          "name": "Mesa Falleur",
+          "owgr": null
+        },
+        {
+          "name": "Michael Feagles",
+          "owgr": null
+        },
+        {
+          "name": "Jorge Fernández Valdés",
+          "owgr": 379
+        },
+        {
+          "name": "Zack Fischer",
+          "owgr": 353
+        },
+        {
+          "name": "Patrick Fishburn",
+          "owgr": 311
+        },
+        {
+          "name": "Patrick Flavin",
+          "owgr": 394
+        },
+        {
+          "name": "Nick Gabrelcik",
+          "owgr": 282
+        },
+        {
+          "name": "Abel Gallegos",
+          "owgr": null
+        },
+        {
+          "name": "Nicolo Galletti",
+          "owgr": 410
+        },
+        {
+          "name": "Brice Garnett",
+          "owgr": 316
+        },
+        {
+          "name": "Mark Goetz",
+          "owgr": 962
+        },
+        {
+          "name": "Drew Goodman",
+          "owgr": 642
+        },
+        {
+          "name": "Noah Goodwin",
+          "owgr": 360
+        },
+        {
+          "name": "Will Gordon",
+          "owgr": 407
+        },
+        {
+          "name": "Luke Guthrie",
+          "owgr": null
+        },
+        {
+          "name": "Adam Hadwin",
+          "owgr": 348
+        },
+        {
+          "name": "Blaine Hale, Jr.",
+          "owgr": 578
+        },
+        {
+          "name": "Cole Hammer",
+          "owgr": 289
+        },
+        {
+          "name": "Frankie Harris",
+          "owgr": 314
+        },
+        {
+          "name": "Robbie Higgins",
+          "owgr": null
+        },
+        {
+          "name": "Harry Higgs",
+          "owgr": 440
+        },
+        {
+          "name": "Kensei Hirata",
+          "owgr": 283
+        },
+        {
+          "name": "Derek Hitchner",
+          "owgr": 232
+        },
+        {
+          "name": "Brandon Hoelzer",
+          "owgr": null
+        },
+        {
+          "name": "Rico Hoey",
+          "owgr": 116
+        },
+        {
+          "name": "Jake Holbrook",
+          "owgr": null
+        },
+        {
+          "name": "Yusaku Hosono",
+          "owgr": 172
+        },
+        {
+          "name": "Ryo Ishikawa",
+          "owgr": 328
+        },
+        {
+          "name": "Filip Jakubcik",
+          "owgr": 891
+        },
+        {
+          "name": "Esteban Jaramillo",
+          "owgr": null
+        },
+        {
+          "name": "Brendon Jelley",
+          "owgr": null
+        },
+        {
+          "name": "Takumi Kanaya",
+          "owgr": 209
+        },
+        {
+          "name": "Jeffrey Kang",
+          "owgr": 383
+        },
+        {
+          "name": "Chan Kim",
+          "owgr": 318
+        },
+        {
+          "name": "Chris Kirk",
+          "owgr": 114
+        },
+        {
+          "name": "Patton Kizzire",
+          "owgr": 474
+        },
+        {
+          "name": "Chris Korte",
+          "owgr": 438
+        },
+        {
+          "name": "Jinichiro Kozuma",
+          "owgr": 430
+        },
+        {
+          "name": "Hank Lebioda",
+          "owgr": 350
+        },
+        {
+          "name": "Bryan Lee",
+          "owgr": 731
+        },
+        {
+          "name": "K.H. Lee",
+          "owgr": null
+        },
+        {
+          "name": "Sang-hee Lee",
+          "owgr": 233
+        },
+        {
+          "name": "Adam Long",
+          "owgr": null
+        },
+        {
+          "name": "William Love",
+          "owgr": null
+        },
+        {
+          "name": "Justin Lower",
+          "owgr": 377
+        },
+        {
+          "name": "Jack Lundin",
+          "owgr": 459
+        },
+        {
+          "name": "Christiaan Maas",
+          "owgr": 522
+        },
+        {
+          "name": "Peter Malnati",
+          "owgr": 467
+        },
+        {
+          "name": "Ben Martin",
+          "owgr": 478
+        },
+        {
+          "name": "Logan McAllister",
+          "owgr": 333
+        },
+        {
+          "name": "Max McGreevy",
+          "owgr": 136
+        },
+        {
+          "name": "Mitchell Meissner",
+          "owgr": 399
+        },
+        {
+          "name": "Taylor Montgomery",
+          "owgr": 317
+        },
+        {
+          "name": "Sebastian Moss",
+          "owgr": 869
+        },
+        {
+          "name": "Drew Nesbitt",
+          "owgr": 241
+        },
+        {
+          "name": "James Nicholas",
+          "owgr": 355
+        },
+        {
+          "name": "Charlie Nikitas",
+          "owgr": 444
+        },
+        {
+          "name": "S.Y. Noh",
+          "owgr": 381
+        },
+        {
+          "name": "Henrik Norlander",
+          "owgr": 638
+        },
+        {
+          "name": "Pontus Nyholm",
+          "owgr": 358
+        },
+        {
+          "name": "Seungtaek Oh",
+          "owgr": 582
+        },
+        {
+          "name": "John Pak",
+          "owgr": 276
+        },
+        {
+          "name": "Étienne Papineau",
+          "owgr": 216
+        },
+        {
+          "name": "Sangha Park",
+          "owgr": null
+        },
+        {
+          "name": "Jeremy Paul",
+          "owgr": 349
+        },
+        {
+          "name": "Matthieu Pavon",
+          "owgr": 235
+        },
+        {
+          "name": "Jake Peacock",
+          "owgr": null
+        },
+        {
+          "name": "Corey Pereira",
+          "owgr": 354
+        },
+        {
+          "name": "Paul Peterson",
+          "owgr": 323
+        },
+        {
+          "name": "Nathan Petronzio",
+          "owgr": null
+        },
+        {
+          "name": "Trent Phillips",
+          "owgr": 368
+        },
+        {
+          "name": "Thomas Ponder",
+          "owgr": 284
+        },
+        {
+          "name": "Luke Potter",
+          "owgr": 692
+        },
+        {
+          "name": "Alex Price",
+          "owgr": null
+        },
+        {
+          "name": "Chez Reavie",
+          "owgr": 707
+        },
+        {
+          "name": "Davis Riley",
+          "owgr": 151
+        },
+        {
+          "name": "Brett Roberts",
+          "owgr": 736
+        },
+        {
+          "name": "Thomas Rosenmueller",
+          "owgr": 296
+        },
+        {
+          "name": "Gordon Sargent",
+          "owgr": 307
+        },
+        {
+          "name": "Joey Savoie",
+          "owgr": 336
+        },
+        {
+          "name": "Chad Sewell",
+          "owgr": 502
+        },
+        {
+          "name": "Patrick Sheehan",
+          "owgr": 597
+        },
+        {
+          "name": "Robby Shelton",
+          "owgr": 250
+        },
+        {
+          "name": "Sanghun Shin",
+          "owgr": 330
+        },
+        {
+          "name": "Neal Shipley",
+          "owgr": 161
+        },
+        {
+          "name": "William Sides",
+          "owgr": 373
+        },
+        {
+          "name": "Greyson Sigg",
+          "owgr": 515
+        },
+        {
+          "name": "Ian Simon",
+          "owgr": null
+        },
+        {
+          "name": "Roger Sloan",
+          "owgr": 480
+        },
+        {
+          "name": "Hayden Springer",
+          "owgr": 226
+        },
+        {
+          "name": "Owen Stamper",
+          "owgr": null
+        },
+        {
+          "name": "Jimmy Stanger",
+          "owgr": 399
+        },
+        {
+          "name": "Yuta Sugiura",
+          "owgr": 187
+        },
+        {
+          "name": "Jase Summy",
+          "owgr": 666
+        },
+        {
+          "name": "Julian Suri",
+          "owgr": 393
+        },
+        {
+          "name": "Daniel Svärd",
+          "owgr": 546
+        },
+        {
+          "name": "Adam Svensson",
+          "owgr": 562
+        },
+        {
+          "name": "Jesper Svensson",
+          "owgr": 205
+        },
+        {
+          "name": "Cameron Tankersley",
+          "owgr": null
+        },
+        {
+          "name": "Alejandro Tosti",
+          "owgr": 472
+        },
+        {
+          "name": "Travis Trace",
+          "owgr": 352
+        },
+        {
+          "name": "Ethan Tseng",
+          "owgr": null
+        },
+        {
+          "name": "Kevin Tway",
+          "owgr": null
+        },
+        {
+          "name": "Jackson Van Paris",
+          "owgr": 478
+        },
+        {
+          "name": "Caleb VanArragon",
+          "owgr": 297
+        },
+        {
+          "name": "John VanDerLaan",
+          "owgr": 295
+        },
+        {
+          "name": "Kevin Velo",
+          "owgr": null
+        },
+        {
+          "name": "Ryan Voois",
+          "owgr": null
+        },
+        {
+          "name": "Joey Vrzich",
+          "owgr": 661
+        },
+        {
+          "name": "Danny Walker",
+          "owgr": 332
+        },
+        {
+          "name": "Matthew Watkins",
+          "owgr": null
+        },
+        {
+          "name": "Kyle Westmoreland",
+          "owgr": 388
+        },
+        {
+          "name": "Daniel Wetterich",
+          "owgr": null
+        },
+        {
+          "name": "Vince Whaley",
+          "owgr": 236
+        },
+        {
+          "name": "Tim Widing",
+          "owgr": null
+        },
+        {
+          "name": "Wells Williams",
+          "owgr": null
+        },
+        {
+          "name": "Aaron Wise",
+          "owgr": 477
+        },
+        {
+          "name": "Dylan Wu",
+          "owgr": 421
+        },
+        {
+          "name": "Carl Yuan",
+          "owgr": 560
+        }
+      ],
       "alternates": [],
       "watch": [
         {
