@@ -25,17 +25,17 @@
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+35000"
+          "odds": "+100000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+440"
+          "odds": "+480"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+850"
+          "odds": "+1200"
         },
         {
           "name": "Rickie Fowler",
@@ -45,7 +45,7 @@
         {
           "name": "Ryan Gerard",
           "owgr": 24,
-          "odds": "+100000"
+          "odds": "+75000"
         },
         {
           "name": "Chris Gotterup",
@@ -55,7 +55,7 @@
         {
           "name": "Si Woo Kim",
           "owgr": 15,
-          "odds": "+1500"
+          "odds": "+2200"
         },
         {
           "name": "Tom Kim",
@@ -75,17 +75,17 @@
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+550"
+          "odds": "+300"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "+135"
+          "odds": "+145"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+1600"
+          "odds": "+2000"
         },
         {
           "name": "Sepp Straka",
@@ -104,7 +104,7 @@
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+650"
+          "odds": "+700"
         }
       ],
       "alternates": [],
