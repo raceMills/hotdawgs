@@ -15,27 +15,27 @@
         {
           "name": "Keegan Bradley",
           "owgr": 63,
-          "odds": "+35000"
+          "odds": "+100000"
         },
         {
           "name": "Michael Brennan",
           "owgr": 18,
-          "odds": "+10000"
+          "odds": "+100000"
         },
         {
           "name": "Jacob Bridgeman",
           "owgr": 17,
-          "odds": "+4000"
+          "odds": "+35000"
         },
         {
           "name": "Sam Burns",
           "owgr": 10,
-          "odds": "+950"
+          "odds": "+440"
         },
         {
           "name": "Matt Fitzpatrick",
           "owgr": 3,
-          "odds": "+2000"
+          "odds": "+850"
         },
         {
           "name": "Rickie Fowler",
@@ -45,7 +45,7 @@
         {
           "name": "Ryan Gerard",
           "owgr": 24,
-          "odds": "+17500"
+          "odds": "+100000"
         },
         {
           "name": "Chris Gotterup",
@@ -55,7 +55,7 @@
         {
           "name": "Si Woo Kim",
           "owgr": 15,
-          "odds": "+4000"
+          "odds": "+1500"
         },
         {
           "name": "Tom Kim",
@@ -70,22 +70,22 @@
         {
           "name": "Hideki Matsuyama",
           "owgr": 29,
-          "odds": "+4500"
+          "odds": "+100000"
         },
         {
           "name": "Xander Schauffele",
           "owgr": 8,
-          "odds": "+390"
+          "odds": "+550"
         },
         {
           "name": "Scottie Scheffler",
           "owgr": 1,
-          "odds": "-155"
+          "odds": "+135"
         },
         {
           "name": "J.J. Spaun",
           "owgr": 11,
-          "odds": "+1800"
+          "odds": "+1600"
         },
         {
           "name": "Sepp Straka",
@@ -104,35 +104,11 @@
         {
           "name": "Cameron Young",
           "owgr": 4,
-          "odds": "+2000"
+          "odds": "+650"
         }
       ],
       "alternates": [],
       "watch": [
-        {
-          "round": 3,
-          "start": 1796490000000,
-          "end": 1796499000000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 3,
-          "start": 1796499000000,
-          "end": 1796508000000,
-          "kind": "TV",
-          "network": "NBC",
-          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
-        },
-        {
-          "round": 3,
-          "start": 1796499000000,
-          "end": 1796508000000,
-          "kind": "TV",
-          "network": "Peacock",
-          "url": "https://www.peacocktv.com/golf"
-        },
         {
           "round": 4,
           "start": 1796574600000,
@@ -224,6 +200,27 @@
           "Matt Fitzpatrick": 1796492640000,
           "Scottie Scheffler": 1796493300000,
           "Xander Schauffele": 1796493300000
+        },
+        "4": {
+          "Tiger Woods": 1796571960000,
+          "Chris Gotterup": 1796572620000,
+          "Robert MacIntyre": 1796572620000,
+          "Sepp Straka": 1796573280000,
+          "Akshay Bhatia": 1796573280000,
+          "Tom Kim": 1796573940000,
+          "Rickie Fowler": 1796573940000,
+          "Keegan Bradley": 1796574600000,
+          "Hideki Matsuyama": 1796574600000,
+          "Ryan Gerard": 1796575560000,
+          "Michael Brennan": 1796575560000,
+          "J.J. Spaun": 1796576220000,
+          "Jacob Bridgeman": 1796576220000,
+          "Xander Schauffele": 1796576880000,
+          "Si Woo Kim": 1796576880000,
+          "Cameron Young": 1796577540000,
+          "Matt Fitzpatrick": 1796577540000,
+          "Sam Burns": 1796578200000,
+          "Scottie Scheffler": 1796578200000
         }
       }
     },
