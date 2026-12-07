@@ -2,185 +2,6 @@
   "source": "PGA Tour",
   "events": [
     {
-      "pgaTourId": "R2026478",
-      "name": "Hero World Challenge",
-      "start": "2026-12-03",
-      "updated": "2026-12-05T14:20:52.166Z",
-      "players": [
-        {
-          "name": "Akshay Bhatia",
-          "owgr": 37
-        },
-        {
-          "name": "Keegan Bradley",
-          "owgr": 63
-        },
-        {
-          "name": "Michael Brennan",
-          "owgr": 18
-        },
-        {
-          "name": "Jacob Bridgeman",
-          "owgr": 17
-        },
-        {
-          "name": "Sam Burns",
-          "owgr": 10
-        },
-        {
-          "name": "Matt Fitzpatrick",
-          "owgr": 3
-        },
-        {
-          "name": "Rickie Fowler",
-          "owgr": 51
-        },
-        {
-          "name": "Ryan Gerard",
-          "owgr": 24
-        },
-        {
-          "name": "Chris Gotterup",
-          "owgr": 7
-        },
-        {
-          "name": "Si Woo Kim",
-          "owgr": 15
-        },
-        {
-          "name": "Tom Kim",
-          "owgr": 28
-        },
-        {
-          "name": "Robert MacIntyre",
-          "owgr": 22
-        },
-        {
-          "name": "Hideki Matsuyama",
-          "owgr": 29
-        },
-        {
-          "name": "Xander Schauffele",
-          "owgr": 8
-        },
-        {
-          "name": "Scottie Scheffler",
-          "owgr": 1
-        },
-        {
-          "name": "J.J. Spaun",
-          "owgr": 11
-        },
-        {
-          "name": "Sepp Straka",
-          "owgr": 45
-        },
-        {
-          "name": "Justin Thomas",
-          "owgr": 33
-        },
-        {
-          "name": "Tiger Woods",
-          "owgr": null
-        },
-        {
-          "name": "Cameron Young",
-          "owgr": 4
-        }
-      ],
-      "alternates": [],
-      "watch": [],
-      "where": null,
-      "tees": {
-        "1": {
-          "Akshay Bhatia": 1796313060000,
-          "Si Woo Kim": 1796313060000,
-          "Ryan Gerard": 1796313720000,
-          "Michael Brennan": 1796313720000,
-          "Sepp Straka": 1796314380000,
-          "Robert MacIntyre": 1796314380000,
-          "J.J. Spaun": 1796315040000,
-          "Jacob Bridgeman": 1796315040000,
-          "Sam Burns": 1796315700000,
-          "Chris Gotterup": 1796315700000,
-          "Rickie Fowler": 1796316360000,
-          "Keegan Bradley": 1796316360000,
-          "Justin Thomas": 1796317020000,
-          "Tiger Woods": 1796317020000,
-          "Tom Kim": 1796317680000,
-          "Scottie Scheffler": 1796317680000,
-          "Xander Schauffele": 1796318340000,
-          "Matt Fitzpatrick": 1796318340000,
-          "Cameron Young": 1796319000000,
-          "Hideki Matsuyama": 1796319000000
-        },
-        "2": {
-          "Justin Thomas": 1796399160000,
-          "Tiger Woods": 1796399160000,
-          "Akshay Bhatia": 1796399820000,
-          "Jacob Bridgeman": 1796399820000,
-          "Tom Kim": 1796400480000,
-          "Chris Gotterup": 1796400480000,
-          "Robert MacIntyre": 1796401140000,
-          "Keegan Bradley": 1796401140000,
-          "Ryan Gerard": 1796401800000,
-          "Sepp Straka": 1796401800000,
-          "J.J. Spaun": 1796402460000,
-          "Cameron Young": 1796402460000,
-          "Hideki Matsuyama": 1796403120000,
-          "Si Woo Kim": 1796403120000,
-          "Michael Brennan": 1796403780000,
-          "Rickie Fowler": 1796403780000,
-          "Sam Burns": 1796404440000,
-          "Scottie Scheffler": 1796404440000,
-          "Matt Fitzpatrick": 1796405100000,
-          "Xander Schauffele": 1796405100000
-        },
-        "3": {
-          "Robert MacIntyre": 1796487060000,
-          "Tiger Woods": 1796487060000,
-          "Tom Kim": 1796487720000,
-          "Akshay Bhatia": 1796488380000,
-          "Chris Gotterup": 1796488380000,
-          "Michael Brennan": 1796489040000,
-          "Rickie Fowler": 1796489040000,
-          "Keegan Bradley": 1796489700000,
-          "Ryan Gerard": 1796489700000,
-          "Sepp Straka": 1796490660000,
-          "Cameron Young": 1796490660000,
-          "Sam Burns": 1796491320000,
-          "Jacob Bridgeman": 1796491320000,
-          "Hideki Matsuyama": 1796491980000,
-          "Si Woo Kim": 1796491980000,
-          "J.J. Spaun": 1796492640000,
-          "Matt Fitzpatrick": 1796492640000,
-          "Scottie Scheffler": 1796493300000,
-          "Xander Schauffele": 1796493300000
-        },
-        "4": {
-          "Tiger Woods": 1796571960000,
-          "Chris Gotterup": 1796572620000,
-          "Robert MacIntyre": 1796572620000,
-          "Sepp Straka": 1796573280000,
-          "Akshay Bhatia": 1796573280000,
-          "Tom Kim": 1796573940000,
-          "Rickie Fowler": 1796573940000,
-          "Keegan Bradley": 1796574600000,
-          "Hideki Matsuyama": 1796574600000,
-          "Ryan Gerard": 1796575560000,
-          "Michael Brennan": 1796575560000,
-          "J.J. Spaun": 1796576220000,
-          "Jacob Bridgeman": 1796576220000,
-          "Xander Schauffele": 1796576880000,
-          "Si Woo Kim": 1796576880000,
-          "Cameron Young": 1796577540000,
-          "Matt Fitzpatrick": 1796577540000,
-          "Sam Burns": 1796578200000,
-          "Scottie Scheffler": 1796578200000
-        }
-      }
-    },
-    {
       "pgaTourId": "R2026088",
       "name": "PGA Tour Q-School presented by Korn Ferry",
       "start": "2026-12-10",
@@ -864,6 +685,203 @@
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        }
+      ],
+      "where": null,
+      "tees": {}
+    },
+    {
+      "pgaTourId": "R2026551",
+      "name": "Grant Thornton Invitational",
+      "start": "2026-12-11",
+      "updated": "2026-12-04T23:11:05.406Z",
+      "players": [
+        {
+          "name": "Akshay Bhatia",
+          "owgr": 37
+        },
+        {
+          "name": "Michael Brennan",
+          "owgr": 18
+        },
+        {
+          "name": "Jacob Bridgeman",
+          "owgr": 17
+        },
+        {
+          "name": "Blades Brown",
+          "owgr": 56
+        },
+        {
+          "name": "Bud Cauley",
+          "owgr": 48
+        },
+        {
+          "name": "Eugenio Chacarra",
+          "owgr": 34
+        },
+        {
+          "name": "Corey Conners",
+          "owgr": 70
+        },
+        {
+          "name": "Lauren Coughlin",
+          "owgr": null
+        },
+        {
+          "name": "Harris English",
+          "owgr": 47
+        },
+        {
+          "name": "Alex Fitzpatrick",
+          "owgr": 62
+        },
+        {
+          "name": "Ryan Gerard",
+          "owgr": 24
+        },
+        {
+          "name": "Chris Gotterup",
+          "owgr": 7
+        },
+        {
+          "name": "Brooke Henderson",
+          "owgr": null
+        },
+        {
+          "name": "Esther Henseleit",
+          "owgr": null
+        },
+        {
+          "name": "Michael Kim",
+          "owgr": 64
+        },
+        {
+          "name": "Tom Kim",
+          "owgr": 28
+        },
+        {
+          "name": "Kurt Kitayama",
+          "owgr": 44
+        },
+        {
+          "name": "Lydia Ko",
+          "owgr": null
+        },
+        {
+          "name": "Jackson Koivun",
+          "owgr": 52
+        },
+        {
+          "name": "Nelly Korda",
+          "owgr": null
+        },
+        {
+          "name": "Jennifer Kupcho",
+          "owgr": null
+        },
+        {
+          "name": "Alison Lee",
+          "owgr": null
+        },
+        {
+          "name": "Gaby Lopez",
+          "owgr": null
+        },
+        {
+          "name": "Yealimi Noh",
+          "owgr": null
+        },
+        {
+          "name": "Andrew Novak",
+          "owgr": 66
+        },
+        {
+          "name": "Kiara Romero",
+          "owgr": null
+        },
+        {
+          "name": "Haeran Ryu",
+          "owgr": null
+        },
+        {
+          "name": "Patty Tavatanakit",
+          "owgr": null
+        },
+        {
+          "name": "Lexi Thompson",
+          "owgr": null
+        },
+        {
+          "name": "Lilia Vu",
+          "owgr": null
+        },
+        {
+          "name": "Lottie Woad",
+          "owgr": null
+        },
+        {
+          "name": "Ruoning Yin",
+          "owgr": null
+        }
+      ],
+      "alternates": [],
+      "watch": [
+        {
+          "round": 1,
+          "start": 1797012000000,
+          "end": 1797022800000,
+          "kind": "TV",
+          "network": "GOLF Channel",
+          "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 4,
+          "start": 1797102000000,
+          "end": 1797105600000,
+          "kind": "TV",
+          "network": "GOLF Channel",
+          "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 2,
+          "start": 1797105600000,
+          "end": 1797112800000,
+          "kind": "TV",
+          "network": "NBC",
+          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
+        },
+        {
+          "round": 2,
+          "start": 1797105600000,
+          "end": 1797112800000,
+          "kind": "TV",
+          "network": "Peacock",
+          "url": "https://www.peacocktv.com/golf"
+        },
+        {
+          "round": 4,
+          "start": 1797184800000,
+          "end": 1797188400000,
+          "kind": "TV",
+          "network": "GOLF Channel",
+          "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 4,
+          "start": 1797188400000,
+          "end": 1797195600000,
+          "kind": "TV",
+          "network": "NBC",
+          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
+        },
+        {
+          "round": 4,
+          "start": 1797188400000,
+          "end": 1797195600000,
+          "kind": "TV",
+          "network": "Peacock",
+          "url": "https://www.peacocktv.com/golf"
         }
       ],
       "where": null,
