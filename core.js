@@ -120,7 +120,25 @@
     }
     return null;
   }
-  function parseScoreboard(data) {
+  // Withdrawals during the tournament. ESPN only shows them once the event is final,
+  // so they're spotted two other ways:
+  // 1) The PGA Tour's tee sheet for the next round leaves them out (no cut on that
+  //    round, or the field barely shrank, so it isn't a cut).
+  // 2) They stopped partway through a round and the field is two rounds past them.
+  function midWithdrawals(raw, tees, maxRound) {
+    const out = new Set();
+    if (tees) {
+      const sheet = (rn) => { const t = tees[rn]; return t && Object.keys(t).length >= 2 ? new Set(Object.keys(t).map(compactKey)) : null; };
+      const R = Object.keys(tees).map(Number).filter(rn => sheet(rn)).sort((a, b) => b - a)[0];
+      const now = R && sheet(R), prev = R && sheet(R - 1);
+      if (now && prev && (R !== 3 || now.size >= 0.85 * prev.size)) {
+        raw.forEach(p => { const k = compactKey(p.name); if (prev.has(k) && !now.has(k) && p.round < R) out.add(p.name); });
+      }
+    }
+    raw.forEach(p => { if (p.holes > 0 && p.holes < 18 && maxRound - p.round >= 2) out.add(p.name); });
+    return out;
+  }
+  function parseScoreboard(data, opts) {
     const ev = ((data && data.events) || [])[0];
     const comp = ev && (ev.competitions || [])[0];
     const final = !!(ev && ev.status && ev.status.type && ev.status.type.completed);
@@ -145,8 +163,14 @@
       };
     }).filter(p => p.name).sort((x, y) => x.order - y.order);
     const maxRound = raw.reduce((m, p) => Math.max(m, p.round), 0);
-    const missedCut = (p) => maxRound >= 3 && p.round <= 2;
-    const withdrew = (p) => final && maxRound >= 4 && !missedCut(p) && (p.round < 4 || (p.holes > 0 && p.holes < 18));
+    // A golfer still on round 2 once round 3 is going missed the cut, unless the PGA Tour's
+    // round-3 tee sheet has them (they just haven't teed off) or the event has no cut
+    const r3 = !final && opts && opts.tees && opts.tees[3] && Object.keys(opts.tees[3]).length >= 2 ? new Set(Object.keys(opts.tees[3]).map(compactKey)) : null;
+    const r2 = r3 && opts.tees[2] ? Object.keys(opts.tees[2]).length : 0;
+    const noCut = r3 && r2 && r3.size >= 0.85 * r2;
+    const missedCut = (p) => maxRound >= 3 && p.round <= 2 && !noCut && !(r3 && r3.has(compactKey(p.name)));
+    const midWD = final ? new Set() : midWithdrawals(raw, opts && opts.tees, maxRound);
+    const withdrew = (p) => !missedCut(p) && (midWD.has(p.name) || (final && maxRound >= 4 && (p.round < 4 || (p.holes > 0 && p.holes < 18))));
     const inPlay = raw.filter(p => !missedCut(p) && !withdrew(p));
     const score = (p) => parsePar(p.toPar);
     const started = maxRound > 0;

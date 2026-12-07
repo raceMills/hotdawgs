@@ -59,7 +59,10 @@ async function board(start) {
   try {
     const r = await fetch(ESPN + (start ? "?dates=" + start.replace(/-/g, "") : ""));
     if (!r.ok) return null;
-    return C.parseScoreboard(await r.json());
+    const json = await r.json();
+    const ev0 = ((json && json.events) || [])[0];
+    const saved = ev0 && ev0.date ? savedField(String(ev0.date).slice(0, 10)) : null;
+    return C.parseScoreboard(json, { tees: saved && saved.tees });
   } catch (e) { return null; }
 }
 function savedField(start) {
@@ -221,8 +224,10 @@ async function liveTick(w) {
   if (!started && !(sameEvent && b.event.final)) {
     // Withdrawals: a picked golfer is no longer in a full field
     let players = sameEvent ? b.players.map(p => ({ name: p.name })) : [];
-    if (players.length < 60) { const saved = savedField(t.start); players = saved ? saved.players.map(p => ({ name: p.name })) : []; }
-    if (players.length >= 60) {
+    const saved = savedField(t.start);
+    const need = saved ? Math.min(60, Math.max(10, saved.players.length - 2)) : 60;
+    if (players.length < need) players = saved ? saved.players.map(p => ({ name: p.name })) : [];
+    if (players.length >= need) {
       C.matchPickNames(players, entries.map(e => e.name));
       for (const e of entries) {
         if (players.some(p => p.name === e.name)) continue;
@@ -259,6 +264,15 @@ async function liveTick(w) {
         const amt = r.rules.reduce((sum, id) => sum + C.amountFor(id, config.amounts), 0);
         notify(C.MEMBERS, `🔄 ${r.winner} takes the lead!`, `${best ? `${best.e.name} is ${where(best.p.posText)} (${best.p.toPar}${best.p.thru ? ", thru " + best.p.thru : ""}). ` : ""}${doc.liveLeader} drops out of the money. $${amt} each on the line.`, `lead-${w}`);
       }
+    }
+    // Withdrawals mid-tournament: everyone has teed off, so there's no replacement
+    for (const e of entries) {
+      const p = find(e.name);
+      if (!p || p.posText !== "WD") continue;
+      once(`wd-${e.name}`, () => {
+        notify(e.who, "⚠️ Your golfer withdrew", `${e.name} withdrew from the ${ev}. Everyone has teed off, so there's no replacement this week.`, `wd-${w}`);
+        notify(C.MEMBERS.filter(m => m !== e.who), "⚠️ Withdrawal", `${e.name} (${e.who}'s ${e.kind}) withdrew from the ${ev}.`, `wd-${w}`);
+      });
     }
     // Eagles: a pool golfer's score drops 2+ on a single hole
     const snap = {};

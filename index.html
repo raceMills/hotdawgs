@@ -260,7 +260,7 @@
 <script>
   // App version. Bump it on every release: files load with it, and open phones notice
   // a new number and reload themselves.
-  const APP_VERSION = "2026-12-03.2";
+  const APP_VERSION = "2026-12-07.1";
   async function checkForUpdate() {
     try {
       const r = await fetch(location.pathname + "?check=" + Date.now(), { cache: "no-store" });
@@ -983,7 +983,11 @@
         const res = await fetch(base + (query || ""), { cache: "no-store", signal: ctl.signal });
         clearTimeout(t);
         if (!res.ok) throw new Error("HTTP " + res.status);
-        return parseScoreboard(await res.json());
+        const json = await res.json();
+        // Tee sheets help spot golfers who withdraw mid-tournament
+        const ev0 = ((json && json.events) || [])[0];
+        const tees = ev0 && ev0.date ? await savedTees(String(ev0.date).slice(0, 10)) : null;
+        return parseScoreboard(json, { tees });
       } catch (e) { lastErr = e; }
     }
     throw lastErr || new Error("no scores");
@@ -1069,7 +1073,7 @@
         });
       }
       if (dataReady) matchPickNames(board.players, entriesFor(currentWeek()).map(e => e.name));
-      live = { ok: true, loading: false, error: "", players: board.players, calendar: board.calendar, fetchedAt: new Date(), event: board.event, fieldSource };
+      live = { ok: true, loading: false, error: "", players: board.players, calendar: board.calendar, fetchedAt: new Date(), event: board.event, fieldSource, fieldSize: saved ? saved.players.length : 0 };
     } catch (e) {
       live.loading = false;
       live.ok = false;

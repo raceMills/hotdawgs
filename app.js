@@ -2771,7 +2771,9 @@
     if (((weekOf(week).withdrawn || {})[name])) return true; // marked by the commissioner
     const lp = live.players.find(p => p.name === name);
     if (week === currentWeek() && lp && lp.posText === "WD") return true;
-    if (week !== currentWeek() || !live.event || live.players.length < 60) return false;
+    // A small invitational (like the 20-man Hero) has a small field, so compare to the posted field size
+    const need = live.fieldSize ? Math.min(60, Math.max(10, live.fieldSize - 2)) : 60;
+    if (week !== currentWeek() || !live.event || live.players.length < need) return false;
     if (live.players.some(p => p.posText && p.posText !== "—")) return false;
     const pin = weekTourney(week);
     if (pin && live.event.start !== pin.start) return false;
@@ -2873,8 +2875,8 @@
     const myWD = C.entriesOf(weekOf(currentWeek()).picks).filter(e => e.who === me && isWD(currentWeek(), e.name));
     if (myWD.length) out.push(`<div class="card hd-hero hot" id="hdWDCard"><div class="hd-kicker">Withdrawal</div>
       <div class="hd-headline">⚠️ ${esc(myWD[0].name)} withdrew</div>
-      <p class="hint" style="margin:0">Pool rule: you can replace him with any ${myWD[0].kind} who hasn't teed off yet.</p>
-      <button class="btn" style="background:#fff;color:var(--ink)" data-fun="swap" data-name="${esc(myWD[0].name)}">Pick a replacement</button></div>`);
+      ${swapOptions(currentWeek(), myWD[0].kind).length ? `<p class="hint" style="margin:0">Pool rule: you can replace him with any ${myWD[0].kind} who hasn't teed off yet.</p>
+      <button class="btn" style="background:#fff;color:var(--ink)" data-fun="swap" data-name="${esc(myWD[0].name)}">Pick a replacement</button>` : `<p class="hint" style="margin:0">He pulled out mid-tournament. Everyone has already teed off, so there's no replacement this week.</p>`}</div>`);
     const ow = owing();
     const mine = ow.find(([m]) => m === me);
     if (ow.length) out.push(`<div class="card" ${mine ? `style="border-color:var(--red)"` : ""}>
