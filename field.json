@@ -9,88 +9,71 @@
       "players": [
         {
           "name": "Akshay Bhatia",
-          "owgr": 37,
-          "odds": "+100000"
+          "owgr": 37
         },
         {
           "name": "Keegan Bradley",
-          "owgr": 63,
-          "odds": "+100000"
+          "owgr": 63
         },
         {
           "name": "Michael Brennan",
-          "owgr": 18,
-          "odds": "+100000"
+          "owgr": 18
         },
         {
           "name": "Jacob Bridgeman",
-          "owgr": 17,
-          "odds": "+100000"
+          "owgr": 17
         },
         {
           "name": "Sam Burns",
-          "owgr": 10,
-          "odds": "+480"
+          "owgr": 10
         },
         {
           "name": "Matt Fitzpatrick",
-          "owgr": 3,
-          "odds": "+1200"
+          "owgr": 3
         },
         {
           "name": "Rickie Fowler",
-          "owgr": 51,
-          "odds": "+100000"
+          "owgr": 51
         },
         {
           "name": "Ryan Gerard",
-          "owgr": 24,
-          "odds": "+75000"
+          "owgr": 24
         },
         {
           "name": "Chris Gotterup",
-          "owgr": 7,
-          "odds": "+100000"
+          "owgr": 7
         },
         {
           "name": "Si Woo Kim",
-          "owgr": 15,
-          "odds": "+2200"
+          "owgr": 15
         },
         {
           "name": "Tom Kim",
-          "owgr": 28,
-          "odds": "+100000"
+          "owgr": 28
         },
         {
           "name": "Robert MacIntyre",
-          "owgr": 22,
-          "odds": "+100000"
+          "owgr": 22
         },
         {
           "name": "Hideki Matsuyama",
-          "owgr": 29,
-          "odds": "+100000"
+          "owgr": 29
         },
         {
           "name": "Xander Schauffele",
-          "owgr": 8,
-          "odds": "+300"
+          "owgr": 8
         },
         {
           "name": "Scottie Scheffler",
-          "owgr": 1,
-          "odds": "+145"
+          "owgr": 1
         },
         {
           "name": "J.J. Spaun",
-          "owgr": 11,
-          "odds": "+2000"
+          "owgr": 11
         },
         {
           "name": "Sepp Straka",
-          "owgr": 45,
-          "odds": "+100000"
+          "owgr": 45
         },
         {
           "name": "Justin Thomas",
@@ -98,42 +81,15 @@
         },
         {
           "name": "Tiger Woods",
-          "owgr": null,
-          "odds": "+100000"
+          "owgr": null
         },
         {
           "name": "Cameron Young",
-          "owgr": 4,
-          "odds": "+700"
+          "owgr": 4
         }
       ],
       "alternates": [],
-      "watch": [
-        {
-          "round": 4,
-          "start": 1796574600000,
-          "end": 1796581800000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 4,
-          "start": 1796581800000,
-          "end": 1796592600000,
-          "kind": "TV",
-          "network": "NBC",
-          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
-        },
-        {
-          "round": 4,
-          "start": 1796581800000,
-          "end": 1796592600000,
-          "kind": "TV",
-          "network": "Peacock",
-          "url": "https://www.peacocktv.com/golf"
-        }
-      ],
+      "watch": [],
       "where": null,
       "tees": {
         "1": {
