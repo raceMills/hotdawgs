@@ -5,7 +5,7 @@
       "pgaTourId": "R2026088",
       "name": "PGA Tour Q-School presented by Korn Ferry",
       "start": "2026-12-10",
-      "updated": "2026-12-05T15:15:50.134Z",
+      "updated": "2026-12-12T15:20:50.824Z",
       "players": [
         {
           "name": "Tyson Alexander",
@@ -655,33 +655,25 @@
       "alternates": [],
       "watch": [
         {
-          "round": 3,
-          "start": 1797098400000,
-          "end": 1797105600000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 3,
-          "start": 1797105600000,
-          "end": 1797112800000,
+          "round": 4,
+          "start": 1797177600000,
+          "end": 1797181200000,
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
         },
         {
           "round": 4,
-          "start": 1797181200000,
-          "end": 1797188400000,
+          "start": 1797177600000,
+          "end": 1797192000000,
           "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
+          "network": "CNBC",
+          "url": "https://www.cnbc.com/live-tv/"
         },
         {
           "round": 4,
           "start": 1797188400000,
-          "end": 1797195600000,
+          "end": 1797192000000,
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
@@ -1310,38 +1302,6 @@
       ],
       "alternates": [],
       "watch": [
-        {
-          "round": 2,
-          "start": 1797102000000,
-          "end": 1797105600000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 2,
-          "start": 1797102000000,
-          "end": 1797112800000,
-          "kind": "Featured groups",
-          "network": "ESPN+",
-          "url": "https://espn.smart.link/88r9d3tmo"
-        },
-        {
-          "round": 2,
-          "start": 1797105600000,
-          "end": 1797112800000,
-          "kind": "TV",
-          "network": "NBC",
-          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
-        },
-        {
-          "round": 2,
-          "start": 1797105600000,
-          "end": 1797112800000,
-          "kind": "TV",
-          "network": "Peacock",
-          "url": "https://www.peacocktv.com/golf"
-        },
         {
           "round": 2,
           "start": 1797135300000,
