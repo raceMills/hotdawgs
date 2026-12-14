@@ -2,106 +2,62 @@
   "source": "PGA Tour",
   "events": [
     {
-      "pgaTourId": "R2026088",
-      "name": "PGA Tour Q-School presented by Korn Ferry",
-      "start": "2026-12-10",
-      "updated": "2026-12-12T15:20:50.824Z",
+      "pgaTourId": "R2026006",
+      "name": "Sony Open in Hawaii",
+      "start": "2026-01-15",
+      "updated": "2026-02-01T15:10:30.746Z",
       "players": [
         {
-          "name": "Tyson Alexander",
-          "owgr": 760
+          "name": "Zach Bauchou",
+          "owgr": 145
         },
         {
-          "name": "Alejandro Alonso",
-          "owgr": null
+          "name": "Daniel Berger",
+          "owgr": 78
         },
         {
-          "name": "Felipe Alvarez",
-          "owgr": null
-        },
-        {
-          "name": "Seonghyeon An",
-          "owgr": null
-        },
-        {
-          "name": "Mason Andersen",
-          "owgr": 380
-        },
-        {
-          "name": "Carson Bacha",
-          "owgr": 454
-        },
-        {
-          "name": "Aaron Baddeley",
-          "owgr": null
-        },
-        {
-          "name": "Andrew Beckler",
-          "owgr": null
-        },
-        {
-          "name": "Brandon Berry",
-          "owgr": 694
-        },
-        {
-          "name": "Bryan Bigley",
-          "owgr": null
-        },
-        {
-          "name": "Justin Biwer",
-          "owgr": 315
+          "name": "Zac Blair",
+          "owgr": 135
         },
         {
           "name": "Chandler Blanchet",
           "owgr": 158
         },
         {
-          "name": "Barend Botha",
-          "owgr": 311
+          "name": "Keegan Bradley",
+          "owgr": 62
         },
         {
-          "name": "Joseph Bramlett",
-          "owgr": 341
+          "name": "Michael Brennan",
+          "owgr": 20
         },
         {
-          "name": "Jackson Buchanan",
-          "owgr": 376
+          "name": "Jacob Bridgeman",
+          "owgr": 17
         },
         {
-          "name": "Bronson Burgoon",
-          "owgr": 460
+          "name": "Dan Brown",
+          "owgr": 132
         },
         {
-          "name": "John Marshall Butler",
-          "owgr": 261
+          "name": "Anson Cabello",
+          "owgr": null
+        },
+        {
+          "name": "Brian Campbell",
+          "owgr": 208
         },
         {
           "name": "Rafael Campos",
           "owgr": 548
         },
         {
-          "name": "Will Cannon",
-          "owgr": 415
+          "name": "Ricky Castillo",
+          "owgr": 89
         },
         {
-          "name": "Frankie Capan III",
-          "owgr": 569
-        },
-        {
-          "name": "Jay Card III",
-          "owgr": 257
-        },
-        {
-          "name": "Ben Carr",
-          "owgr": 339
-        },
-        {
-          "name": "Jackson Chandler",
-          "owgr": null
-        },
-        {
-          "name": "Paul Chang",
-          "owgr": null
+          "name": "Bud Cauley",
+          "owgr": 48
         },
         {
           "name": "Davis Chatfield",
@@ -112,1221 +68,861 @@
           "owgr": 282
         },
         {
-          "name": "Ford Clegg",
-          "owgr": null
+          "name": "Eric Cole",
+          "owgr": 90
         },
         {
-          "name": "Tommy Cocha",
-          "owgr": null
+          "name": "Corey Conners",
+          "owgr": 73
         },
         {
-          "name": "Ryan Cole",
-          "owgr": null
-        },
-        {
-          "name": "Trevor Cone",
-          "owgr": 330
-        },
-        {
-          "name": "Parker Coody",
-          "owgr": null
-        },
-        {
-          "name": "Charlie Crockett",
-          "owgr": 371
-        },
-        {
-          "name": "Quade Cummins",
-          "owgr": 604
+          "name": "Pierceson Coody",
+          "owgr": 72
         },
         {
           "name": "Cam Davis",
           "owgr": 448
         },
         {
-          "name": "Santiago de la Fuente",
-          "owgr": 574
-        },
-        {
-          "name": "Quentin Debove",
-          "owgr": 723
-        },
-        {
-          "name": "Anthony Delisanti",
-          "owgr": null
+          "name": "Zecheng Dou",
+          "owgr": 199
         },
         {
           "name": "Adrien Dumont de Chassart",
           "owgr": 191
         },
         {
-          "name": "Tyler Duncan",
-          "owgr": 423
+          "name": "Nick Dunlap",
+          "owgr": 392
         },
         {
-          "name": "Harrison Endycott",
-          "owgr": null
+          "name": "Nico Echavarria",
+          "owgr": 81
         },
         {
-          "name": "Ethan Evans",
-          "owgr": null
+          "name": "Austin Eckroat",
+          "owgr": 248
         },
         {
           "name": "A.J. Ewart",
           "owgr": 213
         },
         {
-          "name": "Mesa Falleur",
-          "owgr": null
+          "name": "Tony Finau",
+          "owgr": 206
         },
         {
-          "name": "Michael Feagles",
-          "owgr": null
+          "name": "Steven Fisk",
+          "owgr": 70
         },
         {
-          "name": "Jorge Fernández Valdés",
-          "owgr": 381
-        },
-        {
-          "name": "Zack Fischer",
-          "owgr": 357
-        },
-        {
-          "name": "Patrick Fishburn",
-          "owgr": 312
-        },
-        {
-          "name": "Patrick Flavin",
-          "owgr": 396
-        },
-        {
-          "name": "Nick Gabrelcik",
-          "owgr": 288
-        },
-        {
-          "name": "Abel Gallegos",
-          "owgr": null
-        },
-        {
-          "name": "Nicolo Galletti",
-          "owgr": 413
+          "name": "David Ford",
+          "owgr": 176
         },
         {
           "name": "Brice Garnett",
           "owgr": 316
         },
         {
-          "name": "Mark Goetz",
-          "owgr": 972
+          "name": "Ryan Gerard",
+          "owgr": 23
         },
         {
-          "name": "Drew Goodman",
-          "owgr": 644
+          "name": "Doug Ghim",
+          "owgr": 88
         },
         {
-          "name": "Noah Goodwin",
-          "owgr": 363
+          "name": "Emilio Gonzalez",
+          "owgr": 329
         },
         {
-          "name": "Will Gordon",
-          "owgr": 410
+          "name": "Chris Gotterup",
+          "owgr": 9
         },
         {
-          "name": "Luke Guthrie",
-          "owgr": null
+          "name": "Ben Griffin",
+          "owgr": 28
         },
         {
-          "name": "Adam Hadwin",
-          "owgr": 349
+          "name": "Emiliano Grillo",
+          "owgr": 122
         },
         {
-          "name": "Blaine Hale, Jr.",
-          "owgr": 581
+          "name": "Harry Hall",
+          "owgr": 71
         },
         {
-          "name": "Cole Hammer",
-          "owgr": 291
+          "name": "Brian Harman",
+          "owgr": 77
         },
         {
-          "name": "Frankie Harris",
-          "owgr": 313
+          "name": "Russell Henley",
+          "owgr": 12
         },
         {
-          "name": "Robbie Higgins",
-          "owgr": null
+          "name": "Kazuki Higa",
+          "owgr": 204
         },
         {
-          "name": "Harry Higgs",
-          "owgr": 446
+          "name": "Joe Highsmith",
+          "owgr": 344
         },
         {
           "name": "Kensei Hirata",
           "owgr": 289
         },
         {
-          "name": "Derek Hitchner",
-          "owgr": 235
+          "name": "Ryo Hisatsune",
+          "owgr": 67
         },
         {
-          "name": "Brandon Hoelzer",
-          "owgr": null
+          "name": "Lee Hodges",
+          "owgr": 159
         },
         {
           "name": "Rico Hoey",
           "owgr": 120
         },
         {
-          "name": "Jake Holbrook",
-          "owgr": null
+          "name": "Tom Hoge",
+          "owgr": 175
         },
         {
-          "name": "Yusaku Hosono",
-          "owgr": 164
+          "name": "Billy Horschel",
+          "owgr": 181
         },
         {
-          "name": "Ryo Ishikawa",
-          "owgr": 328
+          "name": "Beau Hossler",
+          "owgr": 100
         },
         {
-          "name": "Filip Jakubcik",
-          "owgr": 890
+          "name": "Mark Hubbard",
+          "owgr": 182
         },
         {
-          "name": "Esteban Jaramillo",
-          "owgr": null
-        },
-        {
-          "name": "Brendon Jelley",
-          "owgr": null
+          "name": "Zach Johnson",
+          "owgr": 505
         },
         {
           "name": "Takumi Kanaya",
           "owgr": 211
         },
         {
+          "name": "Kota Kaneko",
+          "owgr": 130
+        },
+        {
           "name": "Jeffrey Kang",
           "owgr": 391
         },
         {
-          "name": "Chan Kim",
-          "owgr": 318
+          "name": "Johnny Keefer",
+          "owgr": 76
+        },
+        {
+          "name": "Michael Kim",
+          "owgr": 65
+        },
+        {
+          "name": "S.H. Kim",
+          "owgr": 212
+        },
+        {
+          "name": "Si Woo Kim",
+          "owgr": 13
+        },
+        {
+          "name": "Tom Kim",
+          "owgr": 29
         },
         {
           "name": "Chris Kirk",
           "owgr": 117
         },
         {
+          "name": "Kurt Kitayama",
+          "owgr": 45
+        },
+        {
           "name": "Patton Kizzire",
           "owgr": 474
         },
         {
-          "name": "Chris Korte",
-          "owgr": 438
+          "name": "Jake Knapp",
+          "owgr": 59
         },
         {
-          "name": "Jinichiro Kozuma",
-          "owgr": 427
+          "name": "Corey Kozuma",
+          "owgr": null
+        },
+        {
+          "name": "Christo Lamprecht",
+          "owgr": 464
         },
         {
           "name": "Hank Lebioda",
           "owgr": 361
         },
         {
-          "name": "Bryan Lee",
-          "owgr": 727
+          "name": "S.T. Lee",
+          "owgr": 551
         },
         {
-          "name": "K.H. Lee",
-          "owgr": null
+          "name": "Haotong Li",
+          "owgr": 97
         },
         {
-          "name": "Sang-hee Lee",
-          "owgr": 233
-        },
-        {
-          "name": "Adam Long",
-          "owgr": null
-        },
-        {
-          "name": "William Love",
-          "owgr": null
-        },
-        {
-          "name": "Justin Lower",
-          "owgr": 384
-        },
-        {
-          "name": "Jack Lundin",
-          "owgr": 459
-        },
-        {
-          "name": "Christiaan Maas",
-          "owgr": 521
+          "name": "Robert MacIntyre",
+          "owgr": 22
         },
         {
           "name": "Peter Malnati",
           "owgr": 465
         },
         {
-          "name": "Ben Martin",
-          "owgr": 479
+          "name": "Hideki Matsuyama",
+          "owgr": 31
         },
         {
-          "name": "Logan McAllister",
-          "owgr": 333
+          "name": "Denny McCarthy",
+          "owgr": 107
+        },
+        {
+          "name": "Matt McCarty",
+          "owgr": 91
         },
         {
           "name": "Max McGreevy",
           "owgr": 136
         },
         {
-          "name": "Mitchell Meissner",
-          "owgr": 404
+          "name": "Maverick McNealy",
+          "owgr": 56
         },
         {
-          "name": "Taylor Montgomery",
-          "owgr": 319
+          "name": "Mac Meissner",
+          "owgr": 103
         },
         {
-          "name": "Sebastian Moss",
-          "owgr": 872
+          "name": "Keith Mitchell",
+          "owgr": 60
         },
         {
-          "name": "Drew Nesbitt",
-          "owgr": 241
+          "name": "Collin Morikawa",
+          "owgr": 14
         },
         {
-          "name": "James Nicholas",
-          "owgr": 359
+          "name": "William Mouw",
+          "owgr": 190
         },
         {
-          "name": "Charlie Nikitas",
-          "owgr": 442
+          "name": "Taisei Nagasaki",
+          "owgr": null
         },
         {
-          "name": "S.Y. Noh",
-          "owgr": 385
-        },
-        {
-          "name": "Henrik Norlander",
-          "owgr": 647
+          "name": "Keita Nakajima",
+          "owgr": 104
         },
         {
           "name": "Pontus Nyholm",
           "owgr": 362
         },
         {
-          "name": "Seungtaek Oh",
-          "owgr": 582
-        },
-        {
-          "name": "John Pak",
-          "owgr": 283
-        },
-        {
-          "name": "Étienne Papineau",
-          "owgr": 216
-        },
-        {
-          "name": "Sangha Park",
-          "owgr": null
-        },
-        {
-          "name": "Jeremy Paul",
-          "owgr": 351
+          "name": "John Parry",
+          "owgr": 115
         },
         {
           "name": "Matthieu Pavon",
           "owgr": 237
         },
         {
-          "name": "Jake Peacock",
-          "owgr": null
+          "name": "Taylor Pendrith",
+          "owgr": 139
         },
         {
-          "name": "Corey Pereira",
-          "owgr": 353
+          "name": "Chandler Phillips",
+          "owgr": 150
         },
         {
-          "name": "Paul Peterson",
-          "owgr": 323
+          "name": "Seamus Power",
+          "owgr": 147
         },
         {
-          "name": "Nathan Petronzio",
-          "owgr": null
+          "name": "Aaron Rai",
+          "owgr": 19
         },
         {
-          "name": "Trent Phillips",
-          "owgr": 377
+          "name": "Chad Ramey",
+          "owgr": 96
         },
         {
-          "name": "Thomas Ponder",
-          "owgr": 290
-        },
-        {
-          "name": "Luke Potter",
-          "owgr": 691
-        },
-        {
-          "name": "Alex Price",
-          "owgr": null
-        },
-        {
-          "name": "Chez Reavie",
-          "owgr": 704
+          "name": "Kristoffer Reitan",
+          "owgr": 32
         },
         {
           "name": "Davis Riley",
           "owgr": 153
         },
         {
-          "name": "Brett Roberts",
-          "owgr": 735
+          "name": "Patrick Rodgers",
+          "owgr": 140
         },
         {
-          "name": "Thomas Rosenmueller",
-          "owgr": 286
+          "name": "Kevin Roy",
+          "owgr": 131
+        },
+        {
+          "name": "Marcelo Rozo",
+          "owgr": 706
+        },
+        {
+          "name": "Adrien Saddier",
+          "owgr": 193
+        },
+        {
+          "name": "Isaiah Salinda",
+          "owgr": 379
         },
         {
           "name": "Gordon Sargent",
           "owgr": 308
         },
         {
-          "name": "Joey Savoie",
-          "owgr": 337
+          "name": "Adam Schenk",
+          "owgr": 279
         },
         {
-          "name": "Chad Sewell",
-          "owgr": 500
+          "name": "Matti Schmid",
+          "owgr": 114
         },
         {
-          "name": "Patrick Sheehan",
-          "owgr": 596
-        },
-        {
-          "name": "Robby Shelton",
-          "owgr": 256
-        },
-        {
-          "name": "Sanghun Shin",
-          "owgr": 325
+          "name": "Adam Scott",
+          "owgr": 44
         },
         {
           "name": "Neal Shipley",
           "owgr": 162
         },
         {
-          "name": "William Sides",
-          "owgr": 374
+          "name": "Webb Simpson",
+          "owgr": 541
         },
         {
-          "name": "Greyson Sigg",
-          "owgr": 520
-        },
-        {
-          "name": "Ian Simon",
+          "name": "Vijay Singh",
           "owgr": null
         },
         {
-          "name": "Roger Sloan",
-          "owgr": 480
+          "name": "Alex Smalley",
+          "owgr": 49
         },
         {
-          "name": "Hayden Springer",
-          "owgr": 227
+          "name": "Jordan Smith",
+          "owgr": 63
         },
         {
-          "name": "Owen Stamper",
-          "owgr": null
+          "name": "Austin Smotherman",
+          "owgr": 51
         },
         {
-          "name": "Jimmy Stanger",
-          "owgr": 403
+          "name": "J.J. Spaun",
+          "owgr": 11
+        },
+        {
+          "name": "Jordan Spieth",
+          "owgr": 74
+        },
+        {
+          "name": "Sam Stevens",
+          "owgr": 87
         },
         {
           "name": "Yuta Sugiura",
           "owgr": 189
         },
         {
-          "name": "Jase Summy",
-          "owgr": 665
-        },
-        {
-          "name": "Julian Suri",
-          "owgr": 399
-        },
-        {
-          "name": "Daniel Svärd",
-          "owgr": 545
-        },
-        {
           "name": "Adam Svensson",
           "owgr": 564
         },
         {
-          "name": "Jesper Svensson",
-          "owgr": 207
+          "name": "Nick Taylor",
+          "owgr": 109
         },
         {
-          "name": "Cameron Tankersley",
-          "owgr": null
+          "name": "Sahith Theegala",
+          "owgr": 98
         },
         {
           "name": "Alejandro Tosti",
           "owgr": 475
         },
         {
-          "name": "Travis Trace",
-          "owgr": 356
-        },
-        {
-          "name": "Ethan Tseng",
-          "owgr": null
-        },
-        {
-          "name": "Kevin Tway",
-          "owgr": null
-        },
-        {
-          "name": "Jackson Van Paris",
-          "owgr": 478
-        },
-        {
-          "name": "Caleb VanArragon",
-          "owgr": 302
+          "name": "Erik van Rooyen",
+          "owgr": 185
         },
         {
           "name": "John VanDerLaan",
           "owgr": 297
         },
         {
-          "name": "Kevin Velo",
-          "owgr": null
-        },
-        {
-          "name": "Ryan Voois",
-          "owgr": null
-        },
-        {
-          "name": "Joey Vrzich",
-          "owgr": 664
-        },
-        {
           "name": "Danny Walker",
           "owgr": 336
-        },
-        {
-          "name": "Matthew Watkins",
-          "owgr": null
-        },
-        {
-          "name": "Kyle Westmoreland",
-          "owgr": 395
-        },
-        {
-          "name": "Daniel Wetterich",
-          "owgr": null
         },
         {
           "name": "Vince Whaley",
           "owgr": 244
         },
         {
-          "name": "Tim Widing",
-          "owgr": null
-        },
-        {
-          "name": "Wells Williams",
-          "owgr": null
-        },
-        {
-          "name": "Aaron Wise",
-          "owgr": 476
+          "name": "Gary Woodland",
+          "owgr": 41
         },
         {
           "name": "Dylan Wu",
           "owgr": 424
         },
         {
-          "name": "Carl Yuan",
-          "owgr": 562
+          "name": "Sudarshan Yellamaraju",
+          "owgr": 121
+        },
+        {
+          "name": "Ren Yonezawa",
+          "owgr": 278
         }
       ],
       "alternates": [],
-      "watch": [
-        {
-          "round": 4,
-          "start": 1797177600000,
-          "end": 1797181200000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 4,
-          "start": 1797177600000,
-          "end": 1797192000000,
-          "kind": "TV",
-          "network": "CNBC",
-          "url": "https://www.cnbc.com/live-tv/"
-        },
-        {
-          "round": 4,
-          "start": 1797188400000,
-          "end": 1797192000000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        }
-      ],
+      "watch": [],
       "where": null,
       "tees": {
         "1": {
-          "Quade Cummins": 1796908500000,
-          "Nathan Petronzio": 1796908500000,
-          "Barend Botha": 1796908500000,
-          "Zack Fischer": 1796908500000,
-          "Joey Savoie": 1796908500000,
-          "Brandon Berry": 1796908500000,
-          "Tommy Cocha": 1796908500000,
-          "Daniel Svärd": 1796908500000,
-          "John Marshall Butler": 1796908500000,
-          "Peter Malnati": 1796908500000,
-          "Kevin Tway": 1796908500000,
-          "Alejandro Tosti": 1796908500000,
-          "Sang-hee Lee": 1796909100000,
-          "Quentin Debove": 1796909100000,
-          "Ethan Evans": 1796909100000,
-          "Frankie Capan III": 1796909100000,
-          "Derek Hitchner": 1796909100000,
-          "Caleb VanArragon": 1796909100000,
-          "Greyson Sigg": 1796909100000,
-          "Chandler Blanchet": 1796909100000,
-          "Jinichiro Kozuma": 1796909100000,
-          "Brice Garnett": 1796909100000,
-          "Brandon Hoelzer": 1796909100000,
-          "Christiaan Maas": 1796909100000,
-          "Adam Long": 1796909700000,
-          "Taylor Montgomery": 1796909700000,
-          "Carson Bacha": 1796909700000,
-          "Michael Feagles": 1796909700000,
-          "Ian Simon": 1796909700000,
-          "Alejandro Alonso": 1796909700000,
-          "Aaron Baddeley": 1796909700000,
-          "Danny Walker": 1796909700000,
-          "Bryan Bigley": 1796909700000,
-          "Hayden Springer": 1796909700000,
-          "Cole Hammer": 1796909700000,
-          "William Sides": 1796909700000,
-          "Patton Kizzire": 1796910300000,
-          "Kevin Velo": 1796910300000,
-          "Andrew Beckler": 1796910300000,
-          "Matthieu Pavon": 1796910300000,
-          "S.Y. Noh": 1796910300000,
-          "Luke Guthrie": 1796910300000,
-          "Pontus Nyholm": 1796910300000,
-          "Ford Clegg": 1796910300000,
-          "Owen Stamper": 1796910300000,
-          "Aaron Wise": 1796910300000,
-          "Jimmy Stanger": 1796910300000,
-          "Harrison Endycott": 1796910300000,
-          "Chris Kirk": 1796910900000,
-          "Dylan Wu": 1796910900000,
-          "John VanDerLaan": 1796910900000,
-          "Paul Peterson": 1796910900000,
-          "Noah Goodwin": 1796910900000,
-          "Julian Suri": 1796910900000,
-          "Davis Chatfield": 1796910900000,
-          "Sanghun Shin": 1796910900000,
-          "Alex Price": 1796910900000,
-          "Rico Hoey": 1796910900000,
-          "Travis Trace": 1796910900000,
-          "Sangha Park": 1796910900000,
-          "Adam Hadwin": 1796911500000,
-          "Ben Martin": 1796911500000,
-          "Brendon Jelley": 1796911500000,
-          "Esteban Jaramillo": 1796911500000,
-          "Jay Card III": 1796911500000,
-          "Chris Korte": 1796911500000,
-          "Hank Lebioda": 1796911500000,
-          "Nicolo Galletti": 1796911500000,
-          "Jackson Chandler": 1796911500000,
-          "Luke Clanton": 1796911500000,
-          "Roger Sloan": 1796911500000,
-          "John Pak": 1796911500000,
-          "Drew Nesbitt": 1796912100000,
-          "Anthony Delisanti": 1796912100000,
-          "William Love": 1796912100000,
-          "Jeffrey Kang": 1796912100000,
-          "Étienne Papineau": 1796912100000,
-          "Robbie Higgins": 1796912100000,
-          "Tyler Duncan": 1796912100000,
-          "Jackson Buchanan": 1796912100000,
-          "Drew Goodman": 1796912100000,
-          "Rafael Campos": 1796912100000,
-          "Henrik Norlander": 1796912100000,
-          "Yusaku Hosono": 1796912100000,
-          "Will Gordon": 1796912700000,
-          "Yuta Sugiura": 1796912700000,
-          "Patrick Fishburn": 1796912700000,
-          "Santiago de la Fuente": 1796912700000,
-          "Jake Peacock": 1796912700000,
-          "Patrick Flavin": 1796912700000,
-          "Jase Summy": 1796912700000,
-          "Ethan Tseng": 1796912700000,
-          "K.H. Lee": 1796912700000,
-          "Harry Higgs": 1796912700000,
-          "Jack Lundin": 1796912700000,
-          "Justin Lower": 1796913300000,
-          "Ryo Ishikawa": 1796913300000,
-          "Trent Phillips": 1796913300000,
-          "Takumi Kanaya": 1796913300000,
-          "A.J. Ewart": 1796913300000,
-          "Ryan Cole": 1796913300000,
-          "Chan Kim": 1796913300000,
-          "Neal Shipley": 1796913300000,
-          "Trevor Cone": 1796913300000,
-          "Kensei Hirata": 1796913300000,
-          "Gordon Sargent": 1796913300000,
-          "Patrick Sheehan": 1796913300000,
-          "Jesper Svensson": 1796913900000,
-          "Bryan Lee": 1796913900000,
-          "Mesa Falleur": 1796913900000,
-          "Adam Svensson": 1796913900000,
-          "Max McGreevy": 1796913900000,
-          "Wells Williams": 1796913900000,
-          "James Nicholas": 1796913900000,
-          "Blaine Hale, Jr.": 1796913900000,
-          "Frankie Harris": 1796913900000,
-          "Parker Coody": 1796913900000,
-          "Will Cannon": 1796913900000,
-          "Daniel Wetterich": 1796913900000,
-          "Felipe Alvarez": 1796914500000,
-          "Abel Gallegos": 1796914500000,
-          "Seonghyeon An": 1796914500000,
-          "Vince Whaley": 1796914500000,
-          "Jeremy Paul": 1796914500000,
-          "Jake Holbrook": 1796914500000,
-          "Corey Pereira": 1796914500000,
-          "Seungtaek Oh": 1796914500000,
-          "Nick Gabrelcik": 1796914500000,
-          "Bronson Burgoon": 1796914500000,
-          "Tyson Alexander": 1796914500000,
-          "Charlie Crockett": 1796914500000,
-          "Mason Andersen": 1796915100000,
-          "Jackson Van Paris": 1796915100000,
-          "Sebastian Moss": 1796915100000,
-          "Mitchell Meissner": 1796915100000,
-          "Matthew Watkins": 1796915100000,
-          "Justin Biwer": 1796915100000,
-          "Cam Davis": 1796915100000,
-          "Ben Carr": 1796915100000,
-          "Thomas Rosenmueller": 1796915100000,
-          "Kyle Westmoreland": 1796915100000,
-          "Carl Yuan": 1796915100000,
-          "Luke Potter": 1796915100000,
-          "Chad Sewell": 1796915700000,
-          "Mark Goetz": 1796915700000,
-          "Thomas Ponder": 1796915700000,
-          "Chez Reavie": 1796915700000,
-          "Adrien Dumont de Chassart": 1796915700000,
-          "Robby Shelton": 1796915700000,
-          "Filip Jakubcik": 1796915700000,
-          "Logan McAllister": 1796915700000,
-          "Ryan Voois": 1796915700000,
-          "Jorge Fernández Valdés": 1796915700000,
-          "Brett Roberts": 1796915700000,
-          "Paul Chang": 1796915700000,
-          "Davis Riley": 1796916300000,
-          "Joseph Bramlett": 1796916300000,
-          "Cameron Tankersley": 1796916300000,
-          "Tim Widing": 1796916300000,
-          "Charlie Nikitas": 1796916300000,
-          "Joey Vrzich": 1796916300000
+          "Brice Garnett": 1768497000000,
+          "Michael Kim": 1768497000000,
+          "Jacob Bridgeman": 1768497000000,
+          "Austin Eckroat": 1768497000000,
+          "Peter Malnati": 1768497000000,
+          "Keith Mitchell": 1768497000000,
+          "Erik van Rooyen": 1768497660000,
+          "Gary Woodland": 1768497660000,
+          "Alex Smalley": 1768497660000,
+          "Matthieu Pavon": 1768497660000,
+          "Sam Stevens": 1768497660000,
+          "Matti Schmid": 1768497660000,
+          "Tom Kim": 1768498320000,
+          "Emiliano Grillo": 1768498320000,
+          "Denny McCarthy": 1768498320000,
+          "Sahith Theegala": 1768498320000,
+          "Seamus Power": 1768498320000,
+          "Kristoffer Reitan": 1768498320000,
+          "Kurt Kitayama": 1768498980000,
+          "Cam Davis": 1768498980000,
+          "Taylor Pendrith": 1768498980000,
+          "J.J. Spaun": 1768498980000,
+          "Collin Morikawa": 1768498980000,
+          "Adam Scott": 1768498980000,
+          "Brian Campbell": 1768499640000,
+          "Harry Hall": 1768499640000,
+          "Corey Conners": 1768499640000,
+          "Ben Griffin": 1768499640000,
+          "Chris Gotterup": 1768499640000,
+          "Russell Henley": 1768499640000,
+          "Adam Schenk": 1768500300000,
+          "Steven Fisk": 1768500300000,
+          "William Mouw": 1768500300000,
+          "Nick Taylor": 1768500300000,
+          "Aaron Rai": 1768500300000,
+          "Robert MacIntyre": 1768500300000,
+          "Patton Kizzire": 1768500960000,
+          "Nick Dunlap": 1768500960000,
+          "Rico Hoey": 1768500960000,
+          "Ryo Hisatsune": 1768500960000,
+          "Danny Walker": 1768500960000,
+          "David Ford": 1768500960000,
+          "Pierceson Coody": 1768501620000,
+          "Kevin Roy": 1768501620000,
+          "Haotong Li": 1768501620000,
+          "Chandler Phillips": 1768501620000,
+          "John Parry": 1768501620000,
+          "S.T. Lee": 1768501620000,
+          "Ricky Castillo": 1768502280000,
+          "Kensei Hirata": 1768502280000,
+          "Corey Kozuma": 1768502280000,
+          "Alejandro Tosti": 1768502280000,
+          "Takumi Kanaya": 1768502280000,
+          "Kota Kaneko": 1768502280000,
+          "John VanDerLaan": 1768502940000,
+          "Gordon Sargent": 1768502940000,
+          "Yuta Sugiura": 1768502940000,
+          "Zecheng Dou": 1768502940000,
+          "Pontus Nyholm": 1768502940000,
+          "Anson Cabello": 1768502940000,
+          "Lee Hodges": 1768513200000,
+          "Tom Hoge": 1768513200000,
+          "Hank Lebioda": 1768513200000,
+          "Adam Svensson": 1768513200000,
+          "Chad Ramey": 1768513200000,
+          "Vince Whaley": 1768513200000,
+          "Patrick Rodgers": 1768513860000,
+          "Bud Cauley": 1768513860000,
+          "Mark Hubbard": 1768513860000,
+          "Eric Cole": 1768513860000,
+          "Zac Blair": 1768513860000,
+          "Dylan Wu": 1768513860000,
+          "Daniel Berger": 1768514520000,
+          "Webb Simpson": 1768514520000,
+          "Doug Ghim": 1768514520000,
+          "Rafael Campos": 1768514520000,
+          "Zach Johnson": 1768514520000,
+          "Beau Hossler": 1768514520000,
+          "Keegan Bradley": 1768515180000,
+          "Hideki Matsuyama": 1768515180000,
+          "Jordan Spieth": 1768515180000,
+          "Joe Highsmith": 1768515180000,
+          "Nico Echavarria": 1768515180000,
+          "Davis Riley": 1768515180000,
+          "Michael Brennan": 1768515840000,
+          "Tony Finau": 1768515840000,
+          "Johnny Keefer": 1768515840000,
+          "Ryan Gerard": 1768515840000,
+          "Chris Kirk": 1768515840000,
+          "Vijay Singh": 1768515840000,
+          "Brian Harman": 1768516500000,
+          "Maverick McNealy": 1768516500000,
+          "Si Woo Kim": 1768516500000,
+          "Matt McCarty": 1768516500000,
+          "Billy Horschel": 1768516500000,
+          "Jake Knapp": 1768516500000,
+          "S.H. Kim": 1768517160000,
+          "Mac Meissner": 1768517160000,
+          "Luke Clanton": 1768517160000,
+          "Austin Smotherman": 1768517160000,
+          "Adrien Saddier": 1768517160000,
+          "Chandler Blanchet": 1768517160000,
+          "Max McGreevy": 1768517820000,
+          "Jordan Smith": 1768517820000,
+          "A.J. Ewart": 1768517820000,
+          "Adrien Dumont de Chassart": 1768517820000,
+          "Davis Chatfield": 1768517820000,
+          "Sudarshan Yellamaraju": 1768517820000,
+          "Neal Shipley": 1768518480000,
+          "Jeffrey Kang": 1768518480000,
+          "Taisei Nagasaki": 1768518480000,
+          "Isaiah Salinda": 1768518480000,
+          "Dan Brown": 1768518480000,
+          "Keita Nakajima": 1768518480000,
+          "Zach Bauchou": 1768519140000,
+          "Marcelo Rozo": 1768519140000,
+          "Kazuki Higa": 1768519140000,
+          "Christo Lamprecht": 1768519140000,
+          "Emilio Gonzalez": 1768519140000,
+          "Ren Yonezawa": 1768519140000
         },
         "2": {
-          "K.H. Lee": 1796994900000,
-          "Harry Higgs": 1796994900000,
-          "Jack Lundin": 1796994900000,
-          "Patrick Flavin": 1796994900000,
-          "Jase Summy": 1796994900000,
-          "Ethan Tseng": 1796994900000,
-          "Patrick Fishburn": 1796994900000,
-          "Santiago de la Fuente": 1796994900000,
-          "Jake Peacock": 1796994900000,
-          "Will Gordon": 1796994900000,
-          "Yuta Sugiura": 1796994900000,
-          "Kensei Hirata": 1796995500000,
-          "Gordon Sargent": 1796995500000,
-          "Patrick Sheehan": 1796995500000,
-          "Chan Kim": 1796995500000,
-          "Neal Shipley": 1796995500000,
-          "Trevor Cone": 1796995500000,
-          "Takumi Kanaya": 1796995500000,
-          "A.J. Ewart": 1796995500000,
-          "Ryan Cole": 1796995500000,
-          "Justin Lower": 1796995500000,
-          "Ryo Ishikawa": 1796995500000,
-          "Trent Phillips": 1796995500000,
-          "Parker Coody": 1796996100000,
-          "Will Cannon": 1796996100000,
-          "Daniel Wetterich": 1796996100000,
-          "James Nicholas": 1796996100000,
-          "Blaine Hale, Jr.": 1796996100000,
-          "Frankie Harris": 1796996100000,
-          "Adam Svensson": 1796996100000,
-          "Max McGreevy": 1796996100000,
-          "Wells Williams": 1796996100000,
-          "Jesper Svensson": 1796996100000,
-          "Bryan Lee": 1796996100000,
-          "Mesa Falleur": 1796996100000,
-          "Bronson Burgoon": 1796996700000,
-          "Tyson Alexander": 1796996700000,
-          "Charlie Crockett": 1796996700000,
-          "Corey Pereira": 1796996700000,
-          "Seungtaek Oh": 1796996700000,
-          "Nick Gabrelcik": 1796996700000,
-          "Vince Whaley": 1796996700000,
-          "Jeremy Paul": 1796996700000,
-          "Jake Holbrook": 1796996700000,
-          "Felipe Alvarez": 1796996700000,
-          "Abel Gallegos": 1796996700000,
-          "Seonghyeon An": 1796996700000,
-          "Kyle Westmoreland": 1796997300000,
-          "Carl Yuan": 1796997300000,
-          "Luke Potter": 1796997300000,
-          "Cam Davis": 1796997300000,
-          "Ben Carr": 1796997300000,
-          "Thomas Rosenmueller": 1796997300000,
-          "Mitchell Meissner": 1796997300000,
-          "Matthew Watkins": 1796997300000,
-          "Justin Biwer": 1796997300000,
-          "Mason Andersen": 1796997300000,
-          "Jackson Van Paris": 1796997300000,
-          "Sebastian Moss": 1796997300000,
-          "Jorge Fernández Valdés": 1796997900000,
-          "Brett Roberts": 1796997900000,
-          "Paul Chang": 1796997900000,
-          "Filip Jakubcik": 1796997900000,
-          "Logan McAllister": 1796997900000,
-          "Ryan Voois": 1796997900000,
-          "Chez Reavie": 1796997900000,
-          "Adrien Dumont de Chassart": 1796997900000,
-          "Robby Shelton": 1796997900000,
-          "Chad Sewell": 1796997900000,
-          "Mark Goetz": 1796997900000,
-          "Thomas Ponder": 1796997900000,
-          "Peter Malnati": 1796998500000,
-          "Kevin Tway": 1796998500000,
-          "Alejandro Tosti": 1796998500000,
-          "Tim Widing": 1796998500000,
-          "Charlie Nikitas": 1796998500000,
-          "Joey Vrzich": 1796998500000,
-          "Zack Fischer": 1796998500000,
-          "Joey Savoie": 1796998500000,
-          "Brandon Berry": 1796998500000,
-          "Davis Riley": 1796998500000,
-          "Joseph Bramlett": 1796998500000,
-          "Cameron Tankersley": 1796998500000,
-          "Brice Garnett": 1796999100000,
-          "Brandon Hoelzer": 1796999100000,
-          "Christiaan Maas": 1796999100000,
-          "Tommy Cocha": 1796999100000,
-          "Daniel Svärd": 1796999100000,
-          "John Marshall Butler": 1796999100000,
-          "Derek Hitchner": 1796999100000,
-          "Caleb VanArragon": 1796999100000,
-          "Quade Cummins": 1796999100000,
-          "Nathan Petronzio": 1796999100000,
-          "Barend Botha": 1796999100000,
-          "Hayden Springer": 1796999700000,
-          "Cole Hammer": 1796999700000,
-          "William Sides": 1796999700000,
-          "Greyson Sigg": 1796999700000,
-          "Chandler Blanchet": 1796999700000,
-          "Jinichiro Kozuma": 1796999700000,
-          "Michael Feagles": 1796999700000,
-          "Ian Simon": 1796999700000,
-          "Alejandro Alonso": 1796999700000,
-          "Sang-hee Lee": 1796999700000,
-          "Quentin Debove": 1796999700000,
-          "Ethan Evans": 1796999700000,
-          "Jimmy Stanger": 1797000300000,
-          "Harrison Endycott": 1797000300000,
-          "Aaron Baddeley": 1797000300000,
-          "Danny Walker": 1797000300000,
-          "Bryan Bigley": 1797000300000,
-          "Matthieu Pavon": 1797000300000,
-          "S.Y. Noh": 1797000300000,
-          "Luke Guthrie": 1797000300000,
-          "Adam Long": 1797000300000,
-          "Taylor Montgomery": 1797000300000,
-          "Carson Bacha": 1797000300000,
-          "Rico Hoey": 1797000900000,
-          "Travis Trace": 1797000900000,
-          "Sangha Park": 1797000900000,
-          "Pontus Nyholm": 1797000900000,
-          "Ford Clegg": 1797000900000,
-          "Owen Stamper": 1797000900000,
-          "Paul Peterson": 1797000900000,
-          "Noah Goodwin": 1797000900000,
-          "Julian Suri": 1797000900000,
-          "Patton Kizzire": 1797000900000,
-          "Kevin Velo": 1797000900000,
-          "Andrew Beckler": 1797000900000,
-          "Luke Clanton": 1797001500000,
-          "Roger Sloan": 1797001500000,
-          "John Pak": 1797001500000,
-          "Davis Chatfield": 1797001500000,
-          "Sanghun Shin": 1797001500000,
-          "Alex Price": 1797001500000,
-          "Esteban Jaramillo": 1797001500000,
-          "Jay Card III": 1797001500000,
-          "Chris Korte": 1797001500000,
-          "Chris Kirk": 1797001500000,
-          "Dylan Wu": 1797001500000,
-          "John VanDerLaan": 1797001500000,
-          "Rafael Campos": 1797002100000,
-          "Henrik Norlander": 1797002100000,
-          "Yusaku Hosono": 1797002100000,
-          "Hank Lebioda": 1797002100000,
-          "Nicolo Galletti": 1797002100000,
-          "Jackson Chandler": 1797002100000,
-          "Jeffrey Kang": 1797002100000,
-          "Étienne Papineau": 1797002100000,
-          "Robbie Higgins": 1797002100000,
-          "Adam Hadwin": 1797002100000,
-          "Ben Martin": 1797002100000,
-          "Brendon Jelley": 1797002100000,
-          "Tyler Duncan": 1797002700000,
-          "Jackson Buchanan": 1797002700000,
-          "Drew Goodman": 1797002700000,
-          "Drew Nesbitt": 1797002700000,
-          "Anthony Delisanti": 1797002700000,
-          "William Love": 1797002700000
+          "Adam Svensson": 1768583400000,
+          "Chad Ramey": 1768583400000,
+          "Vince Whaley": 1768583400000,
+          "Lee Hodges": 1768583400000,
+          "Tom Hoge": 1768583400000,
+          "Hank Lebioda": 1768583400000,
+          "Eric Cole": 1768584060000,
+          "Zac Blair": 1768584060000,
+          "Dylan Wu": 1768584060000,
+          "Patrick Rodgers": 1768584060000,
+          "Bud Cauley": 1768584060000,
+          "Mark Hubbard": 1768584060000,
+          "Rafael Campos": 1768584720000,
+          "Zach Johnson": 1768584720000,
+          "Beau Hossler": 1768584720000,
+          "Daniel Berger": 1768584720000,
+          "Webb Simpson": 1768584720000,
+          "Doug Ghim": 1768584720000,
+          "Joe Highsmith": 1768585380000,
+          "Nico Echavarria": 1768585380000,
+          "Davis Riley": 1768585380000,
+          "Keegan Bradley": 1768585380000,
+          "Hideki Matsuyama": 1768585380000,
+          "Jordan Spieth": 1768585380000,
+          "Ryan Gerard": 1768586040000,
+          "Chris Kirk": 1768586040000,
+          "Vijay Singh": 1768586040000,
+          "Michael Brennan": 1768586040000,
+          "Tony Finau": 1768586040000,
+          "Johnny Keefer": 1768586040000,
+          "Matt McCarty": 1768586700000,
+          "Billy Horschel": 1768586700000,
+          "Jake Knapp": 1768586700000,
+          "Brian Harman": 1768586700000,
+          "Maverick McNealy": 1768586700000,
+          "Si Woo Kim": 1768586700000,
+          "Austin Smotherman": 1768587360000,
+          "Adrien Saddier": 1768587360000,
+          "Chandler Blanchet": 1768587360000,
+          "S.H. Kim": 1768587360000,
+          "Mac Meissner": 1768587360000,
+          "Luke Clanton": 1768587360000,
+          "Adrien Dumont de Chassart": 1768588020000,
+          "Davis Chatfield": 1768588020000,
+          "Sudarshan Yellamaraju": 1768588020000,
+          "Max McGreevy": 1768588020000,
+          "Jordan Smith": 1768588020000,
+          "A.J. Ewart": 1768588020000,
+          "Isaiah Salinda": 1768588680000,
+          "Dan Brown": 1768588680000,
+          "Keita Nakajima": 1768588680000,
+          "Neal Shipley": 1768588680000,
+          "Jeffrey Kang": 1768588680000,
+          "Taisei Nagasaki": 1768588680000,
+          "Christo Lamprecht": 1768589340000,
+          "Emilio Gonzalez": 1768589340000,
+          "Ren Yonezawa": 1768589340000,
+          "Zach Bauchou": 1768589340000,
+          "Marcelo Rozo": 1768589340000,
+          "Kazuki Higa": 1768589340000,
+          "Austin Eckroat": 1768599600000,
+          "Peter Malnati": 1768599600000,
+          "Keith Mitchell": 1768599600000,
+          "Brice Garnett": 1768599600000,
+          "Michael Kim": 1768599600000,
+          "Jacob Bridgeman": 1768599600000,
+          "Matthieu Pavon": 1768600260000,
+          "Sam Stevens": 1768600260000,
+          "Matti Schmid": 1768600260000,
+          "Erik van Rooyen": 1768600260000,
+          "Gary Woodland": 1768600260000,
+          "Alex Smalley": 1768600260000,
+          "Sahith Theegala": 1768600920000,
+          "Seamus Power": 1768600920000,
+          "Kristoffer Reitan": 1768600920000,
+          "Tom Kim": 1768600920000,
+          "Emiliano Grillo": 1768600920000,
+          "Denny McCarthy": 1768600920000,
+          "J.J. Spaun": 1768601580000,
+          "Collin Morikawa": 1768601580000,
+          "Adam Scott": 1768601580000,
+          "Kurt Kitayama": 1768601580000,
+          "Cam Davis": 1768601580000,
+          "Taylor Pendrith": 1768601580000,
+          "Ben Griffin": 1768602240000,
+          "Chris Gotterup": 1768602240000,
+          "Russell Henley": 1768602240000,
+          "Brian Campbell": 1768602240000,
+          "Harry Hall": 1768602240000,
+          "Corey Conners": 1768602240000,
+          "Nick Taylor": 1768602900000,
+          "Aaron Rai": 1768602900000,
+          "Robert MacIntyre": 1768602900000,
+          "Adam Schenk": 1768602900000,
+          "Steven Fisk": 1768602900000,
+          "William Mouw": 1768602900000,
+          "Ryo Hisatsune": 1768603560000,
+          "Danny Walker": 1768603560000,
+          "David Ford": 1768603560000,
+          "Patton Kizzire": 1768603560000,
+          "Nick Dunlap": 1768603560000,
+          "Rico Hoey": 1768603560000,
+          "Chandler Phillips": 1768604220000,
+          "John Parry": 1768604220000,
+          "S.T. Lee": 1768604220000,
+          "Pierceson Coody": 1768604220000,
+          "Kevin Roy": 1768604220000,
+          "Haotong Li": 1768604220000,
+          "Alejandro Tosti": 1768604880000,
+          "Takumi Kanaya": 1768604880000,
+          "Kota Kaneko": 1768604880000,
+          "Ricky Castillo": 1768604880000,
+          "Kensei Hirata": 1768604880000,
+          "Corey Kozuma": 1768604880000,
+          "Zecheng Dou": 1768605540000,
+          "Pontus Nyholm": 1768605540000,
+          "Anson Cabello": 1768605540000,
+          "John VanDerLaan": 1768605540000,
+          "Gordon Sargent": 1768605540000,
+          "Yuta Sugiura": 1768605540000
         },
         "3": {
-          "Will Gordon": 1797086580000,
-          "A.J. Ewart": 1797086580000,
-          "Max McGreevy": 1797086580000,
-          "Charlie Crockett": 1797086580000,
-          "Thomas Rosenmueller": 1797086580000,
-          "Logan McAllister": 1797086580000,
-          "Alejandro Alonso": 1797086580000,
-          "Rafael Campos": 1797086580000,
-          "Yusaku Hosono": 1797086580000,
-          "Jeffrey Kang": 1797086580000,
-          "Harry Higgs": 1797086580000,
-          "Patrick Flavin": 1797086580000,
-          "Quentin Debove": 1797087240000,
-          "Danny Walker": 1797087240000,
-          "Brendon Jelley": 1797087240000,
-          "Charlie Nikitas": 1797087240000,
-          "Brice Garnett": 1797087240000,
-          "Tommy Cocha": 1797087240000,
-          "Gordon Sargent": 1797087240000,
-          "Frankie Harris": 1797087240000,
-          "Barend Botha": 1797087240000,
-          "Mesa Falleur": 1797087240000,
-          "Seungtaek Oh": 1797087240000,
-          "Felipe Alvarez": 1797087240000,
-          "Tim Widing": 1797087900000,
-          "Brandon Hoelzer": 1797087900000,
-          "Greyson Sigg": 1797087900000,
-          "Cole Hammer": 1797087900000,
-          "William Sides": 1797087900000,
-          "Ian Simon": 1797087900000,
-          "Tyler Duncan": 1797087900000,
-          "Jackson Buchanan": 1797087900000,
-          "Ethan Tseng": 1797087900000,
-          "Mason Andersen": 1797087900000,
-          "Chez Reavie": 1797087900000,
-          "Joey Vrzich": 1797087900000,
-          "Brett Roberts": 1797088560000,
-          "Paul Chang": 1797088560000,
-          "Ryan Voois": 1797088560000,
-          "Matthieu Pavon": 1797088560000,
-          "Hank Lebioda": 1797088560000,
-          "Nicolo Galletti": 1797088560000,
-          "Quade Cummins": 1797088560000,
-          "Owen Stamper": 1797088560000,
-          "Julian Suri": 1797088560000,
-          "Derek Hitchner": 1797088560000,
-          "Luke Guthrie": 1797088560000,
-          "Adam Long": 1797088560000,
-          "Justin Lower": 1797089220000,
-          "Trent Phillips": 1797089220000,
-          "Jeremy Paul": 1797089220000,
-          "Jase Summy": 1797089220000,
-          "Kensei Hirata": 1797089220000,
-          "Trevor Cone": 1797089220000,
-          "Jesper Svensson": 1797089220000,
-          "Corey Pereira": 1797089220000,
-          "Sebastian Moss": 1797089220000,
-          "Andrew Beckler": 1797089220000,
-          "Jack Lundin": 1797089220000,
-          "Daniel Wetterich": 1797089220000,
-          "Ben Martin": 1797089880000,
-          "Drew Goodman": 1797089880000,
-          "Anthony Delisanti": 1797089880000,
-          "Kyle Westmoreland": 1797089880000,
-          "Carl Yuan": 1797089880000,
-          "Ben Carr": 1797089880000,
-          "Santiago de la Fuente": 1797089880000,
-          "Jake Peacock": 1797089880000,
-          "Wells Williams": 1797089880000,
-          "Christiaan Maas": 1797089880000,
-          "Michael Feagles": 1797089880000,
-          "Aaron Baddeley": 1797089880000,
-          "Peter Malnati": 1797090540000,
-          "Dylan Wu": 1797090540000,
-          "John VanDerLaan": 1797090540000,
-          "Caleb VanArragon": 1797090540000,
-          "Sangha Park": 1797090540000,
-          "Kevin Velo": 1797090540000,
-          "Luke Clanton": 1797090540000,
-          "Sanghun Shin": 1797090540000,
-          "K.H. Lee": 1797090540000,
-          "Jay Card III": 1797090540000,
-          "Parker Coody": 1797090540000,
-          "Jake Holbrook": 1797090540000,
-          "Chan Kim": 1797091200000,
-          "Adam Svensson": 1797091200000,
-          "Jackson Van Paris": 1797091200000,
-          "Roger Sloan": 1797091200000,
-          "Jackson Chandler": 1797091200000,
-          "Patrick Sheehan": 1797091200000,
-          "Cameron Tankersley": 1797091200000,
-          "Daniel Svärd": 1797091200000,
-          "Patton Kizzire": 1797091200000,
-          "Nathan Petronzio": 1797091200000,
-          "Davis Chatfield": 1797091200000,
-          "Alex Price": 1797091200000,
-          "Taylor Montgomery": 1797091860000,
-          "Pontus Nyholm": 1797091860000,
-          "Noah Goodwin": 1797091860000,
-          "Takumi Kanaya": 1797091860000,
-          "Ryo Ishikawa": 1797091860000,
-          "Seonghyeon An": 1797091860000,
-          "Filip Jakubcik": 1797091860000,
-          "Chad Sewell": 1797091860000,
-          "Joey Savoie": 1797091860000,
-          "Chris Korte": 1797091860000,
-          "James Nicholas": 1797091860000,
-          "Alejandro Tosti": 1797091860000,
-          "Bronson Burgoon": 1797092520000,
-          "Matthew Watkins": 1797092520000,
-          "Justin Biwer": 1797092520000,
-          "Cam Davis": 1797092520000,
-          "Jorge Fernández Valdés": 1797092520000,
-          "Robby Shelton": 1797092520000,
-          "Vince Whaley": 1797092520000,
-          "Abel Gallegos": 1797092520000,
-          "Mitchell Meissner": 1797092520000,
-          "Bryan Bigley": 1797092520000,
-          "Henrik Norlander": 1797092520000,
-          "Robbie Higgins": 1797092520000,
-          "Thomas Ponder": 1797093180000,
-          "John Marshall Butler": 1797093180000,
-          "John Pak": 1797093180000,
-          "Kevin Tway": 1797093180000,
-          "Joseph Bramlett": 1797093180000,
-          "Hayden Springer": 1797093180000,
-          "Will Cannon": 1797093180000,
-          "Tyson Alexander": 1797093180000,
-          "Nick Gabrelcik": 1797093180000,
-          "Ford Clegg": 1797093180000,
-          "Esteban Jaramillo": 1797093180000,
-          "Zack Fischer": 1797093180000,
-          "Bryan Lee": 1797093840000,
-          "Luke Potter": 1797093840000,
-          "Adrien Dumont de Chassart": 1797093840000,
-          "Chandler Blanchet": 1797093840000,
-          "Jinichiro Kozuma": 1797093840000,
-          "Jimmy Stanger": 1797093840000,
-          "William Love": 1797093840000,
-          "Patrick Fishburn": 1797093840000,
-          "Ryan Cole": 1797093840000,
-          "Brandon Berry": 1797093840000,
-          "Yuta Sugiura": 1797093840000,
-          "Blaine Hale, Jr.": 1797093840000,
-          "Davis Riley": 1797094500000,
-          "Travis Trace": 1797094500000,
-          "Rico Hoey": 1797094500000,
-          "Harrison Endycott": 1797094500000,
-          "Carson Bacha": 1797094500000,
-          "Paul Peterson": 1797094500000,
-          "Étienne Papineau": 1797094500000,
-          "Adam Hadwin": 1797094500000,
-          "Drew Nesbitt": 1797094500000,
-          "Sang-hee Lee": 1797094500000,
-          "Mark Goetz": 1797094500000,
-          "Ethan Evans": 1797094500000
+          "Haotong Li": 1768669800000,
+          "Zecheng Dou": 1768669800000,
+          "William Mouw": 1768670340000,
+          "Rico Hoey": 1768670340000,
+          "Sahith Theegala": 1768670880000,
+          "Aaron Rai": 1768670880000,
+          "Zach Bauchou": 1768671420000,
+          "Keith Mitchell": 1768671420000,
+          "Mac Meissner": 1768671960000,
+          "Emilio Gonzalez": 1768671960000,
+          "Matt McCarty": 1768672500000,
+          "Billy Horschel": 1768672500000,
+          "Hideki Matsuyama": 1768673040000,
+          "Johnny Keefer": 1768673040000,
+          "Chad Ramey": 1768673580000,
+          "Webb Simpson": 1768673580000,
+          "Robert MacIntyre": 1768674120000,
+          "Pierceson Coody": 1768674120000,
+          "Denny McCarthy": 1768674660000,
+          "Russell Henley": 1768674660000,
+          "Seamus Power": 1768675500000,
+          "Tom Kim": 1768675500000,
+          "Zach Johnson": 1768676100000,
+          "Vijay Singh": 1768676100000,
+          "Bud Cauley": 1768676700000,
+          "Mark Hubbard": 1768676700000,
+          "Tom Hoge": 1768677300000,
+          "Zac Blair": 1768677300000,
+          "Taylor Pendrith": 1768677900000,
+          "Corey Conners": 1768677900000,
+          "J.J. Spaun": 1768678500000,
+          "Adam Scott": 1768678500000,
+          "Matthieu Pavon": 1768679100000,
+          "Sam Stevens": 1768679100000,
+          "Dan Brown": 1768679700000,
+          "Jacob Bridgeman": 1768679700000,
+          "Joe Highsmith": 1768680300000,
+          "Jordan Smith": 1768680300000,
+          "Kensei Hirata": 1768681200000,
+          "Lee Hodges": 1768681200000,
+          "Kota Kaneko": 1768681800000,
+          "Ricky Castillo": 1768681800000,
+          "Ren Yonezawa": 1768682400000,
+          "Patton Kizzire": 1768682400000,
+          "Jordan Spieth": 1768683000000,
+          "Brian Harman": 1768683000000,
+          "Chandler Phillips": 1768683600000,
+          "Daniel Berger": 1768683600000,
+          "Brice Garnett": 1768684200000,
+          "Michael Kim": 1768684200000,
+          "Dylan Wu": 1768684800000,
+          "Si Woo Kim": 1768684800000,
+          "David Ford": 1768685400000,
+          "Adam Svensson": 1768685400000,
+          "Ben Griffin": 1768686000000,
+          "Harry Hall": 1768686000000,
+          "Alex Smalley": 1768686900000,
+          "Kurt Kitayama": 1768686900000,
+          "Jake Knapp": 1768687500000,
+          "Sudarshan Yellamaraju": 1768687500000,
+          "Nick Dunlap": 1768688100000,
+          "Doug Ghim": 1768688100000,
+          "Patrick Rodgers": 1768688700000,
+          "Ryan Gerard": 1768688700000,
+          "Takumi Kanaya": 1768689300000,
+          "Vince Whaley": 1768689300000,
+          "Chris Gotterup": 1768689900000,
+          "John Parry": 1768689900000,
+          "Kevin Roy": 1768690500000,
+          "Maverick McNealy": 1768690500000,
+          "Adrien Dumont de Chassart": 1768691100000,
+          "Nick Taylor": 1768691100000,
+          "Davis Riley": 1768691700000,
+          "S.H. Kim": 1768691700000
         },
         "4": {
-          "Quentin Debove": 1797164400000,
-          "Brett Roberts": 1797164400000,
-          "Hank Lebioda": 1797164400000,
-          "Caleb VanArragon": 1797164400000,
-          "Chan Kim": 1797164400000,
-          "Jackson Chandler": 1797164400000,
-          "Adam Long": 1797164400000,
-          "Jesper Svensson": 1797164400000,
-          "Jake Peacock": 1797164400000,
-          "Henrik Norlander": 1797164400000,
-          "Barend Botha": 1797164400000,
-          "Tyler Duncan": 1797164400000,
-          "John VanDerLaan": 1797165060000,
-          "Bryan Lee": 1797165060000,
-          "Jimmy Stanger": 1797165060000,
-          "Justin Biwer": 1797165060000,
-          "Chandler Blanchet": 1797165060000,
-          "Jinichiro Kozuma": 1797165060000,
-          "Drew Nesbitt": 1797165060000,
-          "Joey Vrzich": 1797165060000,
-          "Luke Guthrie": 1797165060000,
-          "Jackson Buchanan": 1797165060000,
-          "Andrew Beckler": 1797165060000,
-          "Robbie Higgins": 1797165060000,
-          "Trent Phillips": 1797165720000,
-          "Ben Martin": 1797165720000,
-          "Anthony Delisanti": 1797165720000,
-          "Carson Bacha": 1797165720000,
-          "Max McGreevy": 1797165720000,
-          "Justin Lower": 1797165720000,
-          "Quade Cummins": 1797165720000,
-          "Michael Feagles": 1797165720000,
-          "Jay Card III": 1797165720000,
-          "Patrick Fishburn": 1797165720000,
-          "Mesa Falleur": 1797165720000,
-          "Ethan Tseng": 1797165720000,
-          "Brendon Jelley": 1797166380000,
-          "Tommy Cocha": 1797166380000,
-          "Nicolo Galletti": 1797166380000,
-          "Peter Malnati": 1797166380000,
-          "Roger Sloan": 1797166380000,
-          "Patrick Sheehan": 1797166380000,
-          "Cameron Tankersley": 1797166380000,
-          "Étienne Papineau": 1797166380000,
-          "Frankie Harris": 1797166380000,
-          "Derek Hitchner": 1797166380000,
-          "Jack Lundin": 1797166380000,
-          "Christiaan Maas": 1797166380000,
-          "Will Gordon": 1797167040000,
-          "A.J. Ewart": 1797167040000,
-          "Danny Walker": 1797167040000,
-          "William Sides": 1797167040000,
-          "Jeremy Paul": 1797167040000,
-          "Kensei Hirata": 1797167040000,
-          "Julian Suri": 1797167040000,
-          "Daniel Wetterich": 1797167040000,
-          "Sanghun Shin": 1797167040000,
-          "Aaron Baddeley": 1797167040000,
-          "Davis Chatfield": 1797167040000,
-          "Alejandro Tosti": 1797167040000,
-          "Taylor Montgomery": 1797167700000,
-          "Takumi Kanaya": 1797167700000,
-          "John Marshall Butler": 1797167700000,
-          "Trevor Cone": 1797167700000,
-          "Sangha Park": 1797167700000,
-          "Kevin Velo": 1797167700000,
-          "Will Cannon": 1797167700000,
-          "Patrick Flavin": 1797167700000,
-          "Owen Stamper": 1797167700000,
-          "Abel Gallegos": 1797167700000,
-          "Esteban Jaramillo": 1797167700000,
-          "Seungtaek Oh": 1797167700000,
-          "Carl Yuan": 1797168360000,
-          "Dylan Wu": 1797168360000,
-          "Jackson Van Paris": 1797168360000,
-          "Ryo Ishikawa": 1797168360000,
-          "Jorge Fernández Valdés": 1797168360000,
-          "Harrison Endycott": 1797168360000,
-          "K.H. Lee": 1797168360000,
-          "Patton Kizzire": 1797168360000,
-          "Chad Sewell": 1797168360000,
-          "Parker Coody": 1797168360000,
-          "Felipe Alvarez": 1797168360000,
-          "Chris Korte": 1797168360000,
-          "Thomas Rosenmueller": 1797169020000,
-          "Tim Widing": 1797169020000,
-          "Drew Goodman": 1797169020000,
-          "Logan McAllister": 1797169020000,
-          "Ian Simon": 1797169020000,
-          "Matthieu Pavon": 1797169020000,
-          "Adam Hadwin": 1797169020000,
-          "Alejandro Alonso": 1797169020000,
-          "Harry Higgs": 1797169020000,
-          "James Nicholas": 1797169020000,
-          "Brandon Berry": 1797169020000,
-          "Wells Williams": 1797169020000,
-          "Bronson Burgoon": 1797169680000,
-          "Matthew Watkins": 1797169680000,
-          "Davis Riley": 1797169680000,
-          "Jase Summy": 1797169680000,
-          "Kyle Westmoreland": 1797169680000,
-          "Pontus Nyholm": 1797169680000,
-          "Santiago de la Fuente": 1797169680000,
-          "Daniel Svärd": 1797169680000,
-          "Tyson Alexander": 1797169680000,
-          "Nathan Petronzio": 1797169680000,
-          "Alex Price": 1797169680000,
-          "Ford Clegg": 1797169680000,
-          "Noah Goodwin": 1797170340000,
-          "Luke Potter": 1797170340000,
-          "Ryan Voois": 1797170340000,
-          "Joseph Bramlett": 1797170340000,
-          "Hayden Springer": 1797170340000,
-          "Paul Peterson": 1797170340000,
-          "Rafael Campos": 1797170340000,
-          "Corey Pereira": 1797170340000,
-          "Sebastian Moss": 1797170340000,
-          "Jake Holbrook": 1797170340000,
-          "Bryan Bigley": 1797170340000,
-          "Yuta Sugiura": 1797170340000,
-          "Travis Trace": 1797171000000,
-          "Thomas Ponder": 1797171000000,
-          "Brandon Hoelzer": 1797171000000,
-          "Brice Garnett": 1797171000000,
-          "Paul Chang": 1797171000000,
-          "Kevin Tway": 1797171000000,
-          "Ryan Cole": 1797171000000,
-          "Yusaku Hosono": 1797171000000,
-          "Luke Clanton": 1797171000000,
-          "Blaine Hale, Jr.": 1797171000000,
-          "Sang-hee Lee": 1797171000000,
-          "Zack Fischer": 1797171000000,
-          "Adam Svensson": 1797171660000,
-          "John Pak": 1797171660000,
-          "Adrien Dumont de Chassart": 1797171660000,
-          "Seonghyeon An": 1797171660000,
-          "Charlie Nikitas": 1797171660000,
-          "Mitchell Meissner": 1797171660000,
-          "Nick Gabrelcik": 1797171660000,
-          "William Love": 1797171660000,
-          "Ethan Evans": 1797171660000,
-          "Mark Goetz": 1797171660000,
-          "Rico Hoey": 1797172320000,
-          "Cole Hammer": 1797172320000,
-          "Greyson Sigg": 1797172320000,
-          "Robby Shelton": 1797172320000,
-          "Charlie Crockett": 1797172320000,
-          "Ben Carr": 1797172320000,
-          "Vince Whaley": 1797172320000,
-          "Joey Savoie": 1797172320000,
-          "Filip Jakubcik": 1797172320000
+          "Billy Horschel": 1768756200000,
+          "Chad Ramey": 1768756200000,
+          "Keith Mitchell": 1768756740000,
+          "Zach Johnson": 1768756740000,
+          "Nick Dunlap": 1768757280000,
+          "Jordan Smith": 1768757280000,
+          "Joe Highsmith": 1768757820000,
+          "Brian Harman": 1768757820000,
+          "Mark Hubbard": 1768758360000,
+          "Matthieu Pavon": 1768758360000,
+          "Seamus Power": 1768758900000,
+          "Tom Kim": 1768758900000,
+          "Michael Kim": 1768759440000,
+          "Zecheng Dou": 1768759440000,
+          "J.J. Spaun": 1768759980000,
+          "Kota Kaneko": 1768759980000,
+          "Johnny Keefer": 1768760520000,
+          "Webb Simpson": 1768760520000,
+          "Doug Ghim": 1768761060000,
+          "William Mouw": 1768761060000,
+          "Denny McCarthy": 1768761900000,
+          "Tom Hoge": 1768761900000,
+          "Aaron Rai": 1768762440000,
+          "Mac Meissner": 1768762440000,
+          "Vince Whaley": 1768762980000,
+          "Haotong Li": 1768762980000,
+          "Brice Garnett": 1768763520000,
+          "Kurt Kitayama": 1768763520000,
+          "Pierceson Coody": 1768764060000,
+          "Adam Scott": 1768764060000,
+          "Emilio Gonzalez": 1768764600000,
+          "Matt McCarty": 1768764600000,
+          "Sudarshan Yellamaraju": 1768765140000,
+          "Maverick McNealy": 1768765140000,
+          "Patton Kizzire": 1768765680000,
+          "David Ford": 1768765680000,
+          "Dan Brown": 1768766220000,
+          "Ren Yonezawa": 1768766220000,
+          "Vijay Singh": 1768767060000,
+          "Zac Blair": 1768767060000,
+          "Sahith Theegala": 1768767600000,
+          "Zach Bauchou": 1768767600000,
+          "Takumi Kanaya": 1768768200000,
+          "Rico Hoey": 1768768200000,
+          "Ben Griffin": 1768768800000,
+          "Alex Smalley": 1768768800000,
+          "Daniel Berger": 1768769400000,
+          "Dylan Wu": 1768769400000,
+          "Kensei Hirata": 1768770000000,
+          "Chandler Phillips": 1768770000000,
+          "Taylor Pendrith": 1768770600000,
+          "Sam Stevens": 1768770600000,
+          "Russell Henley": 1768771200000,
+          "Bud Cauley": 1768771200000,
+          "Adrien Dumont de Chassart": 1768771800000,
+          "Robert MacIntyre": 1768771800000,
+          "Jordan Spieth": 1768772700000,
+          "Jake Knapp": 1768772700000,
+          "Lee Hodges": 1768773300000,
+          "Ricky Castillo": 1768773300000,
+          "Hideki Matsuyama": 1768773900000,
+          "Jacob Bridgeman": 1768773900000,
+          "Si Woo Kim": 1768774500000,
+          "S.H. Kim": 1768774500000,
+          "Adam Svensson": 1768775100000,
+          "Patrick Rodgers": 1768775100000,
+          "Nick Taylor": 1768775700000,
+          "Corey Conners": 1768775700000,
+          "Ryan Gerard": 1768776300000,
+          "John Parry": 1768776300000,
+          "Chris Gotterup": 1768776900000,
+          "Kevin Roy": 1768776900000,
+          "Davis Riley": 1768777500000,
+          "Harry Hall": 1768777500000
         }
       }
     },
     {
-      "pgaTourId": "R2026551",
-      "name": "Grant Thornton Invitational",
-      "start": "2026-12-11",
-      "updated": "2026-12-11T23:15:59.402Z",
+      "pgaTourId": "R2026002",
+      "name": "The American Express",
+      "start": "2026-01-22",
+      "updated": "2026-02-11T22:35:20.749Z",
       "players": [
+        {
+          "name": "Ludvig Åberg",
+          "owgr": 21
+        },
+        {
+          "name": "Zach Bauchou",
+          "owgr": 145
+        },
+        {
+          "name": "Daniel Berger",
+          "owgr": 78
+        },
+        {
+          "name": "Christiaan Bezuidenhout",
+          "owgr": 112
+        },
         {
           "name": "Akshay Bhatia",
           "owgr": 37
+        },
+        {
+          "name": "Chandler Blanchet",
+          "owgr": 158
+        },
+        {
+          "name": "Michael Block",
+          "owgr": null
         },
         {
           "name": "Michael Brennan",
@@ -1341,171 +937,1139 @@
           "owgr": 57
         },
         {
+          "name": "Dan Brown",
+          "owgr": 132
+        },
+        {
+          "name": "Sam Burns",
+          "owgr": 8
+        },
+        {
+          "name": "Brian Campbell",
+          "owgr": 208
+        },
+        {
+          "name": "Rafael Campos",
+          "owgr": 548
+        },
+        {
+          "name": "Patrick Cantlay",
+          "owgr": 30
+        },
+        {
+          "name": "Frankie Capan III",
+          "owgr": 569
+        },
+        {
+          "name": "Ricky Castillo",
+          "owgr": 89
+        },
+        {
           "name": "Bud Cauley",
           "owgr": 48
         },
         {
-          "name": "Eugenio Chacarra",
-          "owgr": 34
+          "name": "Davis Chatfield",
+          "owgr": 320
         },
         {
-          "name": "Corey Conners",
-          "owgr": 73
+          "name": "Luke Clanton",
+          "owgr": 282
         },
         {
-          "name": "Lauren Coughlin",
+          "name": "Wyndham Clark",
+          "owgr": 5
+        },
+        {
+          "name": "Eric Cole",
+          "owgr": 90
+        },
+        {
+          "name": "Pierceson Coody",
+          "owgr": 72
+        },
+        {
+          "name": "Joel Dahmen",
+          "owgr": 234
+        },
+        {
+          "name": "Cam Davis",
+          "owgr": 448
+        },
+        {
+          "name": "Jason Day",
+          "owgr": 94
+        },
+        {
+          "name": "Zecheng Dou",
+          "owgr": 199
+        },
+        {
+          "name": "Jason Dufner",
           "owgr": null
+        },
+        {
+          "name": "Adrien Dumont de Chassart",
+          "owgr": 191
+        },
+        {
+          "name": "Nick Dunlap",
+          "owgr": 392
+        },
+        {
+          "name": "Nico Echavarria",
+          "owgr": 81
+        },
+        {
+          "name": "Austin Eckroat",
+          "owgr": 248
         },
         {
           "name": "Harris English",
           "owgr": 47
         },
         {
-          "name": "Alex Fitzpatrick",
-          "owgr": 64
+          "name": "A.J. Ewart",
+          "owgr": 213
+        },
+        {
+          "name": "Tony Finau",
+          "owgr": 206
+        },
+        {
+          "name": "Patrick Fishburn",
+          "owgr": 312
+        },
+        {
+          "name": "Steven Fisk",
+          "owgr": 70
+        },
+        {
+          "name": "Matt Fitzpatrick",
+          "owgr": 4
+        },
+        {
+          "name": "David Ford",
+          "owgr": 176
+        },
+        {
+          "name": "Rickie Fowler",
+          "owgr": 52
+        },
+        {
+          "name": "Brice Garnett",
+          "owgr": 316
         },
         {
           "name": "Ryan Gerard",
           "owgr": 23
         },
         {
-          "name": "Chris Gotterup",
-          "owgr": 9
+          "name": "Doug Ghim",
+          "owgr": 88
         },
         {
-          "name": "Brooke Henderson",
-          "owgr": null
+          "name": "Emilio Gonzalez",
+          "owgr": 329
         },
         {
-          "name": "Esther Henseleit",
-          "owgr": null
+          "name": "Max Greyserman",
+          "owgr": 80
+        },
+        {
+          "name": "Ben Griffin",
+          "owgr": 28
+        },
+        {
+          "name": "Lanto Griffin",
+          "owgr": 263
+        },
+        {
+          "name": "Emiliano Grillo",
+          "owgr": 122
+        },
+        {
+          "name": "Harry Hall",
+          "owgr": 71
+        },
+        {
+          "name": "Brian Harman",
+          "owgr": 77
+        },
+        {
+          "name": "Russell Henley",
+          "owgr": 12
+        },
+        {
+          "name": "Harry Higgs",
+          "owgr": 446
+        },
+        {
+          "name": "Joe Highsmith",
+          "owgr": 344
+        },
+        {
+          "name": "Kensei Hirata",
+          "owgr": 289
+        },
+        {
+          "name": "Ryo Hisatsune",
+          "owgr": 67
+        },
+        {
+          "name": "Lee Hodges",
+          "owgr": 159
+        },
+        {
+          "name": "Rico Hoey",
+          "owgr": 120
+        },
+        {
+          "name": "Charley Hoffman",
+          "owgr": 850
+        },
+        {
+          "name": "Tom Hoge",
+          "owgr": 175
+        },
+        {
+          "name": "Rasmus Højgaard",
+          "owgr": 79
+        },
+        {
+          "name": "Max Homa",
+          "owgr": 83
+        },
+        {
+          "name": "Billy Horschel",
+          "owgr": 181
+        },
+        {
+          "name": "Beau Hossler",
+          "owgr": 100
+        },
+        {
+          "name": "Mark Hubbard",
+          "owgr": 182
+        },
+        {
+          "name": "Mackenzie Hughes",
+          "owgr": 173
+        },
+        {
+          "name": "Stephan Jaeger",
+          "owgr": 127
+        },
+        {
+          "name": "Zach Johnson",
+          "owgr": 505
+        },
+        {
+          "name": "Takumi Kanaya",
+          "owgr": 211
+        },
+        {
+          "name": "Jeffrey Kang",
+          "owgr": 391
+        },
+        {
+          "name": "Johnny Keefer",
+          "owgr": 76
+        },
+        {
+          "name": "Chan Kim",
+          "owgr": 318
         },
         {
           "name": "Michael Kim",
           "owgr": 65
         },
         {
+          "name": "S.H. Kim",
+          "owgr": 212
+        },
+        {
+          "name": "Si Woo Kim",
+          "owgr": 13
+        },
+        {
           "name": "Tom Kim",
           "owgr": 29
+        },
+        {
+          "name": "Chris Kirk",
+          "owgr": 117
         },
         {
           "name": "Kurt Kitayama",
           "owgr": 45
         },
         {
-          "name": "Lydia Ko",
+          "name": "Patton Kizzire",
+          "owgr": 474
+        },
+        {
+          "name": "Matt Kuchar",
+          "owgr": 272
+        },
+        {
+          "name": "Christo Lamprecht",
+          "owgr": 464
+        },
+        {
+          "name": "Andrew Landry",
           "owgr": null
         },
         {
-          "name": "Jackson Koivun",
-          "owgr": 53
+          "name": "Hank Lebioda",
+          "owgr": 361
         },
         {
-          "name": "Nelly Korda",
+          "name": "Min Woo Lee",
+          "owgr": 27
+        },
+        {
+          "name": "S.T. Lee",
+          "owgr": 551
+        },
+        {
+          "name": "Haotong Li",
+          "owgr": 97
+        },
+        {
+          "name": "David Lipsky",
+          "owgr": 155
+        },
+        {
+          "name": "Adam Long",
           "owgr": null
         },
         {
-          "name": "Jennifer Kupcho",
-          "owgr": null
+          "name": "Justin Lower",
+          "owgr": 384
         },
         {
-          "name": "Alison Lee",
-          "owgr": null
+          "name": "Robert MacIntyre",
+          "owgr": 22
         },
         {
-          "name": "Gaby Lopez",
-          "owgr": null
+          "name": "Peter Malnati",
+          "owgr": 465
         },
         {
-          "name": "Yealimi Noh",
-          "owgr": null
+          "name": "Denny McCarthy",
+          "owgr": 107
+        },
+        {
+          "name": "Matt McCarty",
+          "owgr": 91
+        },
+        {
+          "name": "Max McGreevy",
+          "owgr": 136
+        },
+        {
+          "name": "Mac Meissner",
+          "owgr": 103
+        },
+        {
+          "name": "Keith Mitchell",
+          "owgr": 60
+        },
+        {
+          "name": "Taylor Moore",
+          "owgr": 186
+        },
+        {
+          "name": "William Mouw",
+          "owgr": 190
+        },
+        {
+          "name": "Keita Nakajima",
+          "owgr": 104
+        },
+        {
+          "name": "Alex Noren",
+          "owgr": 26
         },
         {
           "name": "Andrew Novak",
           "owgr": 68
         },
         {
-          "name": "Kiara Romero",
-          "owgr": null
+          "name": "Pontus Nyholm",
+          "owgr": 362
         },
         {
-          "name": "Haeran Ryu",
-          "owgr": null
+          "name": "John Parry",
+          "owgr": 115
         },
         {
-          "name": "Patty Tavatanakit",
-          "owgr": null
+          "name": "Matthieu Pavon",
+          "owgr": 237
         },
         {
-          "name": "Lexi Thompson",
-          "owgr": null
+          "name": "Taylor Pendrith",
+          "owgr": 139
         },
         {
-          "name": "Lilia Vu",
-          "owgr": null
+          "name": "Chandler Phillips",
+          "owgr": 150
         },
         {
-          "name": "Lottie Woad",
-          "owgr": null
+          "name": "J.T. Poston",
+          "owgr": 38
         },
         {
-          "name": "Ruoning Yin",
-          "owgr": null
+          "name": "Aldrich Potgieter",
+          "owgr": 133
+        },
+        {
+          "name": "Seamus Power",
+          "owgr": 147
+        },
+        {
+          "name": "Andrew Putnam",
+          "owgr": 128
+        },
+        {
+          "name": "Chad Ramey",
+          "owgr": 96
+        },
+        {
+          "name": "Davis Riley",
+          "owgr": 153
+        },
+        {
+          "name": "Patrick Rodgers",
+          "owgr": 140
+        },
+        {
+          "name": "Justin Rose",
+          "owgr": 18
+        },
+        {
+          "name": "Kevin Roy",
+          "owgr": 131
+        },
+        {
+          "name": "Marcelo Rozo",
+          "owgr": 706
+        },
+        {
+          "name": "Sam Ryder",
+          "owgr": 334
+        },
+        {
+          "name": "Adrien Saddier",
+          "owgr": 193
+        },
+        {
+          "name": "Isaiah Salinda",
+          "owgr": 379
+        },
+        {
+          "name": "Gordon Sargent",
+          "owgr": 308
+        },
+        {
+          "name": "Scottie Scheffler",
+          "owgr": 1
+        },
+        {
+          "name": "Adam Schenk",
+          "owgr": 279
+        },
+        {
+          "name": "Matti Schmid",
+          "owgr": 114
+        },
+        {
+          "name": "Adam Scott",
+          "owgr": 44
+        },
+        {
+          "name": "Neal Shipley",
+          "owgr": 162
+        },
+        {
+          "name": "Alex Smalley",
+          "owgr": 49
+        },
+        {
+          "name": "Jordan Smith",
+          "owgr": 63
+        },
+        {
+          "name": "Austin Smotherman",
+          "owgr": 51
+        },
+        {
+          "name": "Brandt Snedeker",
+          "owgr": 143
+        },
+        {
+          "name": "Jimmy Stanger",
+          "owgr": 403
+        },
+        {
+          "name": "Sam Stevens",
+          "owgr": 87
+        },
+        {
+          "name": "Sepp Straka",
+          "owgr": 43
+        },
+        {
+          "name": "Kevin Streelman",
+          "owgr": 317
+        },
+        {
+          "name": "Jackson Suber",
+          "owgr": 125
+        },
+        {
+          "name": "Adam Svensson",
+          "owgr": 564
+        },
+        {
+          "name": "Jesper Svensson",
+          "owgr": 207
+        },
+        {
+          "name": "Nick Taylor",
+          "owgr": 109
+        },
+        {
+          "name": "Sahith Theegala",
+          "owgr": 98
+        },
+        {
+          "name": "Davis Thompson",
+          "owgr": 152
+        },
+        {
+          "name": "Michael Thorbjornsen",
+          "owgr": 35
+        },
+        {
+          "name": "Alejandro Tosti",
+          "owgr": 475
+        },
+        {
+          "name": "Sami Valimaki",
+          "owgr": 82
+        },
+        {
+          "name": "Erik van Rooyen",
+          "owgr": 185
+        },
+        {
+          "name": "John VanDerLaan",
+          "owgr": 297
+        },
+        {
+          "name": "Jhonattan Vegas",
+          "owgr": 269
+        },
+        {
+          "name": "Kris Ventura",
+          "owgr": 138
+        },
+        {
+          "name": "Karl Vilips",
+          "owgr": 232
+        },
+        {
+          "name": "Camilo Villegas",
+          "owgr": 623
+        },
+        {
+          "name": "Danny Walker",
+          "owgr": 336
+        },
+        {
+          "name": "Matt Wallace",
+          "owgr": 61
+        },
+        {
+          "name": "Vince Whaley",
+          "owgr": 244
+        },
+        {
+          "name": "Gary Woodland",
+          "owgr": 41
+        },
+        {
+          "name": "Dylan Wu",
+          "owgr": 424
+        },
+        {
+          "name": "Sudarshan Yellamaraju",
+          "owgr": 121
+        },
+        {
+          "name": "Carson Young",
+          "owgr": 197
+        },
+        {
+          "name": "Kevin Yu",
+          "owgr": 108
+        },
+        {
+          "name": "Will Zalatoris",
+          "owgr": 711
         }
       ],
       "alternates": [],
-      "watch": [
-        {
-          "round": 2,
-          "start": 1797135300000,
-          "end": 1797199200000,
-          "kind": "Featured groups",
-          "network": "ESPN+",
-          "url": "https://espn.smart.link/88r9d3tmo"
-        },
-        {
-          "round": 3,
-          "start": 1797169500000,
-          "end": 1797184800000,
-          "kind": "Featured groups",
-          "network": "ESPN+",
-          "url": "https://espn.smart.link/88r9d3tmo"
-        },
-        {
-          "round": 3,
-          "start": 1797184800000,
-          "end": 1797188400000,
-          "kind": "TV",
-          "network": "GOLF Channel",
-          "url": "https://www.golfchannel.com/watch/live"
-        },
-        {
-          "round": 3,
-          "start": 1797184800000,
-          "end": 1797195600000,
-          "kind": "Featured groups",
-          "network": "ESPN+",
-          "url": "https://espn.smart.link/88r9d3tmo"
-        },
-        {
-          "round": 3,
-          "start": 1797188400000,
-          "end": 1797195600000,
-          "kind": "TV",
-          "network": "NBC",
-          "url": "air.com.nbcuni.com.nbcsports.liveextra://nbc-pga"
-        },
-        {
-          "round": 3,
-          "start": 1797188400000,
-          "end": 1797195600000,
-          "kind": "TV",
-          "network": "Peacock",
-          "url": "https://www.peacocktv.com/golf"
-        }
-      ],
+      "watch": [],
       "where": null,
-      "tees": {}
+      "tees": {
+        "1": {
+          "Sahith Theegala": 1769099400000,
+          "Patrick Rodgers": 1769099400000,
+          "Kevin Roy": 1769099400000,
+          "Mac Meissner": 1769099400000,
+          "Takumi Kanaya": 1769099400000,
+          "Doug Ghim": 1769099400000,
+          "Vince Whaley": 1769099400000,
+          "Mark Hubbard": 1769099400000,
+          "Bud Cauley": 1769099400000,
+          "Sam Stevens": 1769099400000,
+          "Johnny Keefer": 1769099400000,
+          "Michael Thorbjornsen": 1769099400000,
+          "Joe Highsmith": 1769100060000,
+          "Aldrich Potgieter": 1769100060000,
+          "Tom Kim": 1769100060000,
+          "Lee Hodges": 1769100060000,
+          "Emiliano Grillo": 1769100060000,
+          "Mackenzie Hughes": 1769100060000,
+          "Billy Horschel": 1769100060000,
+          "Min Woo Lee": 1769100060000,
+          "Ludvig Åberg": 1769100060000,
+          "Harris English": 1769100060000,
+          "Will Zalatoris": 1769100060000,
+          "Daniel Berger": 1769100060000,
+          "Pontus Nyholm": 1769100720000,
+          "Jeffrey Kang": 1769100720000,
+          "John VanDerLaan": 1769100720000,
+          "Zecheng Dou": 1769100720000,
+          "Pierceson Coody": 1769100720000,
+          "Jordan Smith": 1769100720000,
+          "Jesper Svensson": 1769100720000,
+          "Kensei Hirata": 1769100720000,
+          "Haotong Li": 1769100720000,
+          "Christo Lamprecht": 1769100720000,
+          "Patrick Fishburn": 1769100720000,
+          "Jackson Suber": 1769100720000,
+          "Seamus Power": 1769101380000,
+          "Taylor Moore": 1769101380000,
+          "Rico Hoey": 1769101380000,
+          "Ryo Hisatsune": 1769101380000,
+          "Matti Schmid": 1769101380000,
+          "David Lipsky": 1769101380000,
+          "Rafael Campos": 1769101380000,
+          "Matt Wallace": 1769101380000,
+          "Adam Long": 1769101380000,
+          "Kevin Streelman": 1769101380000,
+          "Lanto Griffin": 1769101380000,
+          "Erik van Rooyen": 1769101380000,
+          "Davis Thompson": 1769102040000,
+          "Michael Brennan": 1769102040000,
+          "Kurt Kitayama": 1769102040000,
+          "J.T. Poston": 1769102040000,
+          "Sami Valimaki": 1769102040000,
+          "Matthieu Pavon": 1769102040000,
+          "Si Woo Kim": 1769102040000,
+          "Davis Riley": 1769102040000,
+          "Scottie Scheffler": 1769102040000,
+          "Justin Rose": 1769102040000,
+          "Cam Davis": 1769102040000,
+          "Andrew Novak": 1769102040000,
+          "Alejandro Tosti": 1769102700000,
+          "Marcelo Rozo": 1769102700000,
+          "Chan Kim": 1769102700000,
+          "Michael Block": 1769102700000,
+          "Emilio Gonzalez": 1769102700000,
+          "Sudarshan Yellamaraju": 1769102700000,
+          "John Parry": 1769102700000,
+          "Isaiah Salinda": 1769102700000,
+          "Tony Finau": 1769102700000,
+          "Max Greyserman": 1769102700000,
+          "S.H. Kim": 1769102700000,
+          "Frankie Capan III": 1769102700000,
+          "Michael Kim": 1769103360000,
+          "Denny McCarthy": 1769103360000,
+          "Joel Dahmen": 1769103360000,
+          "Beau Hossler": 1769103360000,
+          "Chad Ramey": 1769103360000,
+          "Harry Higgs": 1769103360000,
+          "Tom Hoge": 1769103360000,
+          "Eric Cole": 1769103360000,
+          "Rickie Fowler": 1769103360000,
+          "Nico Echavarria": 1769103360000,
+          "Peter Malnati": 1769103360000,
+          "Brice Garnett": 1769103360000,
+          "Nick Dunlap": 1769104020000,
+          "Gary Woodland": 1769104020000,
+          "Harry Hall": 1769104020000,
+          "Ryan Gerard": 1769104020000,
+          "Jacob Bridgeman": 1769104020000,
+          "Chris Kirk": 1769104020000,
+          "Wyndham Clark": 1769104020000,
+          "Robert MacIntyre": 1769104020000,
+          "Russell Henley": 1769104020000,
+          "Akshay Bhatia": 1769104020000,
+          "Kevin Yu": 1769104020000,
+          "Karl Vilips": 1769104020000,
+          "Austin Smotherman": 1769104680000,
+          "Neal Shipley": 1769104680000,
+          "Jason Dufner": 1769104680000,
+          "Danny Walker": 1769104680000,
+          "Hank Lebioda": 1769104680000,
+          "Dylan Wu": 1769104680000,
+          "Justin Lower": 1769104680000,
+          "Sam Ryder": 1769104680000,
+          "Blades Brown": 1769104680000,
+          "David Ford": 1769104680000,
+          "Adrien Saddier": 1769104680000,
+          "Gordon Sargent": 1769104680000,
+          "Jason Day": 1769105340000,
+          "Alex Noren": 1769105340000,
+          "Adam Svensson": 1769105340000,
+          "Carson Young": 1769105340000,
+          "Austin Eckroat": 1769105340000,
+          "Adam Schenk": 1769105340000,
+          "Matt Fitzpatrick": 1769105340000,
+          "Adam Scott": 1769105340000,
+          "Matt Kuchar": 1769105340000,
+          "Camilo Villegas": 1769105340000,
+          "William Mouw": 1769105340000,
+          "Matt McCarty": 1769105340000,
+          "Charley Hoffman": 1769106000000,
+          "Brandt Snedeker": 1769106000000,
+          "Andrew Putnam": 1769106000000,
+          "Patton Kizzire": 1769106000000,
+          "Chandler Phillips": 1769106000000,
+          "Andrew Landry": 1769106000000,
+          "Christiaan Bezuidenhout": 1769106000000,
+          "Rasmus Højgaard": 1769106000000,
+          "Keith Mitchell": 1769106000000,
+          "Zach Johnson": 1769106000000,
+          "Alex Smalley": 1769106000000,
+          "Max McGreevy": 1769106000000,
+          "Brian Harman": 1769106660000,
+          "Max Homa": 1769106660000,
+          "Stephan Jaeger": 1769106660000,
+          "Brian Campbell": 1769106660000,
+          "Steven Fisk": 1769106660000,
+          "Jhonattan Vegas": 1769106660000,
+          "Patrick Cantlay": 1769106660000,
+          "Ben Griffin": 1769106660000,
+          "Sepp Straka": 1769106660000,
+          "Sam Burns": 1769106660000,
+          "Taylor Pendrith": 1769106660000,
+          "Nick Taylor": 1769106660000,
+          "A.J. Ewart": 1769107320000,
+          "Adrien Dumont de Chassart": 1769107320000,
+          "Kris Ventura": 1769107320000,
+          "Jimmy Stanger": 1769107320000,
+          "Dan Brown": 1769107320000,
+          "Zach Bauchou": 1769107320000,
+          "Ricky Castillo": 1769107320000,
+          "Davis Chatfield": 1769107320000,
+          "Luke Clanton": 1769107320000,
+          "Keita Nakajima": 1769107320000,
+          "S.T. Lee": 1769107320000,
+          "Chandler Blanchet": 1769107320000
+        },
+        "2": {
+          "Rafael Campos": 1769185800000,
+          "Matt Wallace": 1769185800000,
+          "Matti Schmid": 1769185800000,
+          "David Lipsky": 1769185800000,
+          "Lanto Griffin": 1769185800000,
+          "Erik van Rooyen": 1769185800000,
+          "Adam Long": 1769185800000,
+          "Kevin Streelman": 1769185800000,
+          "Rico Hoey": 1769185800000,
+          "Ryo Hisatsune": 1769185800000,
+          "Seamus Power": 1769185800000,
+          "Taylor Moore": 1769185800000,
+          "Si Woo Kim": 1769186460000,
+          "Davis Riley": 1769186460000,
+          "Sami Valimaki": 1769186460000,
+          "Matthieu Pavon": 1769186460000,
+          "Cam Davis": 1769186460000,
+          "Andrew Novak": 1769186460000,
+          "Scottie Scheffler": 1769186460000,
+          "Justin Rose": 1769186460000,
+          "Kurt Kitayama": 1769186460000,
+          "J.T. Poston": 1769186460000,
+          "Davis Thompson": 1769186460000,
+          "Michael Brennan": 1769186460000,
+          "John Parry": 1769187120000,
+          "Isaiah Salinda": 1769187120000,
+          "Emilio Gonzalez": 1769187120000,
+          "Sudarshan Yellamaraju": 1769187120000,
+          "S.H. Kim": 1769187120000,
+          "Frankie Capan III": 1769187120000,
+          "Tony Finau": 1769187120000,
+          "Max Greyserman": 1769187120000,
+          "Chan Kim": 1769187120000,
+          "Michael Block": 1769187120000,
+          "Alejandro Tosti": 1769187120000,
+          "Marcelo Rozo": 1769187120000,
+          "Tom Hoge": 1769187780000,
+          "Eric Cole": 1769187780000,
+          "Chad Ramey": 1769187780000,
+          "Harry Higgs": 1769187780000,
+          "Peter Malnati": 1769187780000,
+          "Brice Garnett": 1769187780000,
+          "Rickie Fowler": 1769187780000,
+          "Nico Echavarria": 1769187780000,
+          "Joel Dahmen": 1769187780000,
+          "Beau Hossler": 1769187780000,
+          "Michael Kim": 1769187780000,
+          "Denny McCarthy": 1769187780000,
+          "Wyndham Clark": 1769188440000,
+          "Robert MacIntyre": 1769188440000,
+          "Jacob Bridgeman": 1769188440000,
+          "Chris Kirk": 1769188440000,
+          "Kevin Yu": 1769188440000,
+          "Karl Vilips": 1769188440000,
+          "Russell Henley": 1769188440000,
+          "Akshay Bhatia": 1769188440000,
+          "Harry Hall": 1769188440000,
+          "Ryan Gerard": 1769188440000,
+          "Nick Dunlap": 1769188440000,
+          "Gary Woodland": 1769188440000,
+          "Justin Lower": 1769189100000,
+          "Sam Ryder": 1769189100000,
+          "Hank Lebioda": 1769189100000,
+          "Dylan Wu": 1769189100000,
+          "Adrien Saddier": 1769189100000,
+          "Gordon Sargent": 1769189100000,
+          "Blades Brown": 1769189100000,
+          "David Ford": 1769189100000,
+          "Jason Dufner": 1769189100000,
+          "Danny Walker": 1769189100000,
+          "Austin Smotherman": 1769189100000,
+          "Neal Shipley": 1769189100000,
+          "Matt Fitzpatrick": 1769189760000,
+          "Adam Scott": 1769189760000,
+          "Austin Eckroat": 1769189760000,
+          "Adam Schenk": 1769189760000,
+          "William Mouw": 1769189760000,
+          "Matt McCarty": 1769189760000,
+          "Matt Kuchar": 1769189760000,
+          "Camilo Villegas": 1769189760000,
+          "Adam Svensson": 1769189760000,
+          "Carson Young": 1769189760000,
+          "Jason Day": 1769189760000,
+          "Alex Noren": 1769189760000,
+          "Christiaan Bezuidenhout": 1769190420000,
+          "Rasmus Højgaard": 1769190420000,
+          "Chandler Phillips": 1769190420000,
+          "Andrew Landry": 1769190420000,
+          "Alex Smalley": 1769190420000,
+          "Max McGreevy": 1769190420000,
+          "Keith Mitchell": 1769190420000,
+          "Zach Johnson": 1769190420000,
+          "Andrew Putnam": 1769190420000,
+          "Patton Kizzire": 1769190420000,
+          "Charley Hoffman": 1769190420000,
+          "Brandt Snedeker": 1769190420000,
+          "Patrick Cantlay": 1769191080000,
+          "Ben Griffin": 1769191080000,
+          "Steven Fisk": 1769191080000,
+          "Jhonattan Vegas": 1769191080000,
+          "Taylor Pendrith": 1769191080000,
+          "Nick Taylor": 1769191080000,
+          "Sepp Straka": 1769191080000,
+          "Sam Burns": 1769191080000,
+          "Stephan Jaeger": 1769191080000,
+          "Brian Campbell": 1769191080000,
+          "Brian Harman": 1769191080000,
+          "Max Homa": 1769191080000,
+          "Ricky Castillo": 1769191740000,
+          "Davis Chatfield": 1769191740000,
+          "Dan Brown": 1769191740000,
+          "Zach Bauchou": 1769191740000,
+          "S.T. Lee": 1769191740000,
+          "Chandler Blanchet": 1769191740000,
+          "Keita Nakajima": 1769191740000,
+          "Kris Ventura": 1769191740000,
+          "Jimmy Stanger": 1769191740000,
+          "A.J. Ewart": 1769191740000,
+          "Adrien Dumont de Chassart": 1769191740000,
+          "Vince Whaley": 1769192400000,
+          "Mark Hubbard": 1769192400000,
+          "Takumi Kanaya": 1769192400000,
+          "Doug Ghim": 1769192400000,
+          "Johnny Keefer": 1769192400000,
+          "Michael Thorbjornsen": 1769192400000,
+          "Bud Cauley": 1769192400000,
+          "Sam Stevens": 1769192400000,
+          "Kevin Roy": 1769192400000,
+          "Mac Meissner": 1769192400000,
+          "Sahith Theegala": 1769192400000,
+          "Patrick Rodgers": 1769192400000,
+          "Billy Horschel": 1769193060000,
+          "Min Woo Lee": 1769193060000,
+          "Emiliano Grillo": 1769193060000,
+          "Mackenzie Hughes": 1769193060000,
+          "Will Zalatoris": 1769193060000,
+          "Daniel Berger": 1769193060000,
+          "Ludvig Åberg": 1769193060000,
+          "Harris English": 1769193060000,
+          "Tom Kim": 1769193060000,
+          "Lee Hodges": 1769193060000,
+          "Joe Highsmith": 1769193060000,
+          "Aldrich Potgieter": 1769193060000,
+          "Jesper Svensson": 1769193720000,
+          "Kensei Hirata": 1769193720000,
+          "Pierceson Coody": 1769193720000,
+          "Jordan Smith": 1769193720000,
+          "Patrick Fishburn": 1769193720000,
+          "Jackson Suber": 1769193720000,
+          "Haotong Li": 1769193720000,
+          "Christo Lamprecht": 1769193720000,
+          "John VanDerLaan": 1769193720000,
+          "Zecheng Dou": 1769193720000,
+          "Pontus Nyholm": 1769193720000,
+          "Jeffrey Kang": 1769193720000
+        },
+        "3": {
+          "Rickie Fowler": 1769272200000,
+          "Nico Echavarria": 1769272200000,
+          "Peter Malnati": 1769272200000,
+          "Brice Garnett": 1769272200000,
+          "Michael Kim": 1769272200000,
+          "Denny McCarthy": 1769272200000,
+          "Joel Dahmen": 1769272200000,
+          "Beau Hossler": 1769272200000,
+          "Chad Ramey": 1769272200000,
+          "Harry Higgs": 1769272200000,
+          "Tom Hoge": 1769272200000,
+          "Eric Cole": 1769272200000,
+          "Russell Henley": 1769272860000,
+          "Akshay Bhatia": 1769272860000,
+          "Kevin Yu": 1769272860000,
+          "Karl Vilips": 1769272860000,
+          "Gary Woodland": 1769272860000,
+          "Harry Hall": 1769272860000,
+          "Ryan Gerard": 1769272860000,
+          "Jacob Bridgeman": 1769272860000,
+          "Chris Kirk": 1769272860000,
+          "Wyndham Clark": 1769272860000,
+          "Robert MacIntyre": 1769272860000,
+          "Blades Brown": 1769273520000,
+          "David Ford": 1769273520000,
+          "Adrien Saddier": 1769273520000,
+          "Gordon Sargent": 1769273520000,
+          "Austin Smotherman": 1769273520000,
+          "Neal Shipley": 1769273520000,
+          "Jason Dufner": 1769273520000,
+          "Danny Walker": 1769273520000,
+          "Hank Lebioda": 1769273520000,
+          "Dylan Wu": 1769273520000,
+          "Justin Lower": 1769273520000,
+          "Sam Ryder": 1769273520000,
+          "Matt Kuchar": 1769274180000,
+          "Camilo Villegas": 1769274180000,
+          "William Mouw": 1769274180000,
+          "Matt McCarty": 1769274180000,
+          "Jason Day": 1769274180000,
+          "Alex Noren": 1769274180000,
+          "Adam Svensson": 1769274180000,
+          "Carson Young": 1769274180000,
+          "Austin Eckroat": 1769274180000,
+          "Adam Schenk": 1769274180000,
+          "Matt Fitzpatrick": 1769274180000,
+          "Adam Scott": 1769274180000,
+          "Keith Mitchell": 1769274840000,
+          "Zach Johnson": 1769274840000,
+          "Alex Smalley": 1769274840000,
+          "Max McGreevy": 1769274840000,
+          "Charley Hoffman": 1769274840000,
+          "Brandt Snedeker": 1769274840000,
+          "Andrew Putnam": 1769274840000,
+          "Patton Kizzire": 1769274840000,
+          "Chandler Phillips": 1769274840000,
+          "Andrew Landry": 1769274840000,
+          "Christiaan Bezuidenhout": 1769274840000,
+          "Rasmus Højgaard": 1769274840000,
+          "Sepp Straka": 1769275500000,
+          "Sam Burns": 1769275500000,
+          "Taylor Pendrith": 1769275500000,
+          "Nick Taylor": 1769275500000,
+          "Brian Harman": 1769275500000,
+          "Max Homa": 1769275500000,
+          "Stephan Jaeger": 1769275500000,
+          "Brian Campbell": 1769275500000,
+          "Steven Fisk": 1769275500000,
+          "Jhonattan Vegas": 1769275500000,
+          "Patrick Cantlay": 1769275500000,
+          "Ben Griffin": 1769275500000,
+          "Keita Nakajima": 1769276160000,
+          "S.T. Lee": 1769276160000,
+          "Chandler Blanchet": 1769276160000,
+          "A.J. Ewart": 1769276160000,
+          "Adrien Dumont de Chassart": 1769276160000,
+          "Kris Ventura": 1769276160000,
+          "Jimmy Stanger": 1769276160000,
+          "Dan Brown": 1769276160000,
+          "Zach Bauchou": 1769276160000,
+          "Ricky Castillo": 1769276160000,
+          "Davis Chatfield": 1769276160000,
+          "Bud Cauley": 1769276820000,
+          "Sam Stevens": 1769276820000,
+          "Johnny Keefer": 1769276820000,
+          "Michael Thorbjornsen": 1769276820000,
+          "Sahith Theegala": 1769276820000,
+          "Patrick Rodgers": 1769276820000,
+          "Kevin Roy": 1769276820000,
+          "Mac Meissner": 1769276820000,
+          "Takumi Kanaya": 1769276820000,
+          "Doug Ghim": 1769276820000,
+          "Vince Whaley": 1769276820000,
+          "Mark Hubbard": 1769276820000,
+          "Harris English": 1769277480000,
+          "Will Zalatoris": 1769277480000,
+          "Daniel Berger": 1769277480000,
+          "Joe Highsmith": 1769277480000,
+          "Aldrich Potgieter": 1769277480000,
+          "Tom Kim": 1769277480000,
+          "Lee Hodges": 1769277480000,
+          "Emiliano Grillo": 1769277480000,
+          "Mackenzie Hughes": 1769277480000,
+          "Billy Horschel": 1769277480000,
+          "Min Woo Lee": 1769277480000,
+          "Haotong Li": 1769278140000,
+          "Christo Lamprecht": 1769278140000,
+          "Patrick Fishburn": 1769278140000,
+          "Jackson Suber": 1769278140000,
+          "Pontus Nyholm": 1769278140000,
+          "Jeffrey Kang": 1769278140000,
+          "John VanDerLaan": 1769278140000,
+          "Zecheng Dou": 1769278140000,
+          "Pierceson Coody": 1769278140000,
+          "Jordan Smith": 1769278140000,
+          "Jesper Svensson": 1769278140000,
+          "Kensei Hirata": 1769278140000,
+          "Adam Long": 1769278800000,
+          "Kevin Streelman": 1769278800000,
+          "Lanto Griffin": 1769278800000,
+          "Erik van Rooyen": 1769278800000,
+          "Seamus Power": 1769278800000,
+          "Taylor Moore": 1769278800000,
+          "Ryo Hisatsune": 1769278800000,
+          "Matti Schmid": 1769278800000,
+          "David Lipsky": 1769278800000,
+          "Rafael Campos": 1769278800000,
+          "Matt Wallace": 1769278800000,
+          "Scottie Scheffler": 1769279460000,
+          "Justin Rose": 1769279460000,
+          "Cam Davis": 1769279460000,
+          "Andrew Novak": 1769279460000,
+          "Davis Thompson": 1769279460000,
+          "Michael Brennan": 1769279460000,
+          "Kurt Kitayama": 1769279460000,
+          "J.T. Poston": 1769279460000,
+          "Sami Valimaki": 1769279460000,
+          "Matthieu Pavon": 1769279460000,
+          "Si Woo Kim": 1769279460000,
+          "Davis Riley": 1769279460000,
+          "Tony Finau": 1769280120000,
+          "Max Greyserman": 1769280120000,
+          "S.H. Kim": 1769280120000,
+          "Frankie Capan III": 1769280120000,
+          "Alejandro Tosti": 1769280120000,
+          "Marcelo Rozo": 1769280120000,
+          "Chan Kim": 1769280120000,
+          "Michael Block": 1769280120000,
+          "Emilio Gonzalez": 1769280120000,
+          "Sudarshan Yellamaraju": 1769280120000,
+          "John Parry": 1769280120000,
+          "Isaiah Salinda": 1769280120000
+        },
+        "4": {
+          "Chad Ramey": 1769358180000,
+          "David Ford": 1769358180000,
+          "Adrien Saddier": 1769358180000,
+          "Dylan Wu": 1769358180000,
+          "Rasmus Højgaard": 1769358180000,
+          "Max Homa": 1769358180000,
+          "Jordan Smith": 1769358840000,
+          "Ryo Hisatsune": 1769358840000,
+          "Matthieu Pavon": 1769358840000,
+          "A.J. Ewart": 1769358840000,
+          "Adrien Dumont de Chassart": 1769358840000,
+          "Seamus Power": 1769358840000,
+          "Sahith Theegala": 1769359500000,
+          "Harris English": 1769359500000,
+          "Min Woo Lee": 1769359500000,
+          "David Lipsky": 1769359500000,
+          "Davis Riley": 1769359500000,
+          "Max Greyserman": 1769359500000,
+          "Adam Scott": 1769360160000,
+          "Nick Taylor": 1769360160000,
+          "Johnny Keefer": 1769360160000,
+          "S.H. Kim": 1769360160000,
+          "Gary Woodland": 1769360160000,
+          "Keith Mitchell": 1769360160000,
+          "Karl Vilips": 1769360820000,
+          "Robert MacIntyre": 1769360820000,
+          "Sam Ryder": 1769360820000,
+          "Alex Smalley": 1769360820000,
+          "Max McGreevy": 1769360820000,
+          "Chandler Phillips": 1769360820000,
+          "Matt Fitzpatrick": 1769361480000,
+          "Pierceson Coody": 1769361480000,
+          "Joel Dahmen": 1769361480000,
+          "Christiaan Bezuidenhout": 1769361480000,
+          "Davis Chatfield": 1769361480000,
+          "Daniel Berger": 1769361480000,
+          "Zach Bauchou": 1769362140000,
+          "Rickie Fowler": 1769362140000,
+          "Jason Day": 1769362140000,
+          "Tom Kim": 1769362140000,
+          "Taylor Moore": 1769362140000,
+          "John Parry": 1769362140000,
+          "Ryan Gerard": 1769362800000,
+          "Sam Burns": 1769362800000,
+          "Ben Griffin": 1769362800000,
+          "Denny McCarthy": 1769362800000,
+          "Harry Hall": 1769362800000,
+          "Matt Kuchar": 1769362800000,
+          "Sam Stevens": 1769363460000,
+          "Haotong Li": 1769363460000,
+          "Russell Henley": 1769363460000,
+          "Carson Young": 1769363460000,
+          "Zach Johnson": 1769363460000,
+          "Ricky Castillo": 1769363460000,
+          "Jacob Bridgeman": 1769364120000,
+          "Austin Smotherman": 1769364120000,
+          "Patrick Cantlay": 1769364120000,
+          "Patrick Rodgers": 1769364120000,
+          "Mac Meissner": 1769364120000,
+          "Will Zalatoris": 1769364120000,
+          "Matt McCarty": 1769364780000,
+          "Andrew Putnam": 1769364780000,
+          "J.T. Poston": 1769364780000,
+          "Billy Horschel": 1769364780000,
+          "Zecheng Dou": 1769364780000,
+          "Eric Cole": 1769365440000,
+          "Wyndham Clark": 1769365440000,
+          "Tom Hoge": 1769365440000,
+          "Rafael Campos": 1769365440000,
+          "Michael Brennan": 1769365440000,
+          "Si Woo Kim": 1769366100000,
+          "Blades Brown": 1769366100000,
+          "Scottie Scheffler": 1769366100000
+        }
+      }
     }
   ]
 }
