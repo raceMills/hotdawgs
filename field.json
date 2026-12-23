@@ -11,11 +11,35 @@
       "watch": [
         {
           "round": 1,
+          "start": 1800549000000,
+          "end": 1800565200000,
+          "kind": "TV",
+          "network": "ESPN+",
+          "url": "https://espn.smart.link/88r9d3tmo"
+        },
+        {
+          "round": 1,
+          "start": 1800554400000,
+          "end": 1800576000000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
+        },
+        {
+          "round": 1,
           "start": 1800565200000,
           "end": 1800576000000,
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 2,
+          "start": 1800640800000,
+          "end": 1800662400000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
         },
         {
           "round": 2,
@@ -27,11 +51,27 @@
         },
         {
           "round": 3,
+          "start": 1800730800000,
+          "end": 1800748800000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
+        },
+        {
+          "round": 3,
           "start": 1800738000000,
           "end": 1800748800000,
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 4,
+          "start": 1800817200000,
+          "end": 1800835200000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
         },
         {
           "round": 4,
@@ -55,11 +95,35 @@
       "watch": [
         {
           "round": 1,
+          "start": 1801068300000,
+          "end": 1801080000000,
+          "kind": "TV",
+          "network": "ESPN+",
+          "url": "https://espn.smart.link/88r9d3tmo"
+        },
+        {
+          "round": 1,
+          "start": 1801072800000,
+          "end": 1801094400000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
+        },
+        {
+          "round": 1,
           "start": 1801080000000,
           "end": 1801094400000,
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 2,
+          "start": 1801159200000,
+          "end": 1801180800000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
         },
         {
           "round": 2,
@@ -76,6 +140,14 @@
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 3,
+          "start": 1801252800000,
+          "end": 1801270800000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
         },
         {
           "round": 3,
@@ -100,6 +172,14 @@
           "kind": "TV",
           "network": "GOLF Channel",
           "url": "https://www.golfchannel.com/watch/live"
+        },
+        {
+          "round": 4,
+          "start": 1801339200000,
+          "end": 1801357200000,
+          "kind": "Radio",
+          "network": "SiriusXM",
+          "url": "https://sxm.app.link/LB0419510CMPMGfndfdpdd"
         },
         {
           "round": 4,
